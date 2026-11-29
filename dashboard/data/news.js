@@ -1,5 +1,5 @@
 window.NEWS_DATA = {
-  "generated_at": "2026-11-28T14:27:53.391197Z",
+  "generated_at": "2026-11-29T14:30:05.708719Z",
   "categories": [
     {
       "id": "top_ai",
@@ -8,73 +8,73 @@ window.NEWS_DATA = {
       "more_url": "https://news.google.com/search?q=artificial%20intelligence%20when%3A1d",
       "items": [
         {
-          "title": "Elon Musk Brands Rival Cloud Giants “Slowpokes” and “Hyposcalers” While Saying Google Could Join Anthropic in Renting More Compute from SpaceX",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPaFkxSGhheFlIYWtXcHdadHkzaEdJZWdid2JEN3cxZDBqTnQ3bWFwQlJnSGJRTk5yczE3aVdNamcxcWJwUG00S3k1VGNFX2tkelF4V2EyOHY0cEhHaHdVbGJxazQ1cV9NTHEwZ0lyNlFvY2p6WDZVZ3U0aGF4YnVRWVpMenJ6NUdkeHlDZ2ljR2wxM1pxMDYzWEp6WDRMTVdxN1pKVXFKSENiVUlOWDZhLVRmbkl3X0Fzd2d3Y1NuVGp6b0NfalE4Ri1vQUJHUld5SDUxWHN3N0NtQ2hKMHh6TFRIeXh4U1c0YzVBeDB3ZjZ4UdIB9wFBVV95cUxQc2V2dGhHbjVUOTRqLS1za0hKTGpXREJkZVg4akNHUjhSVXg0Q2FWakZYVFRmQlBiWlJBcG4xdTJqaFR0U3l2TlgwcEJodmZyOUhpb0xrQWtBaW51ekxYcWllUHVoczl6NXd3azVUdHBJSG1seWxXY1FlekxKN29vR0pqbEFCODBZcnk1WWJEWlBpWHYyblpPdm1CMHMtUmhGNUsyLTJfN3JyTExNcmwyZVduQXp3TndxZDZjRk9wcHhmSmdXdzZWTEFtMVpaOWRvVnpZTVZrSzZvdFRKV1dMNW1ZYnFQajlGUndFWG5COWNwSm5PMUZz?oc=5",
-          "source": "Wccftech",
-          "published": "2026-11-28T13:23:03Z",
-          "summary": ""
-        },
-        {
-          "title": "Brian Roemmele: Google open distillation docs contrast with Anthropic's stance on distillation",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9oTDZNRGhyMHItUXFoQlJDVUNBZXN6VEJhNzhyRE10OC1ZMldqNHA3RlVNLU9oaHhJSWdEZlZweHhOQQ?oc=5",
-          "source": "Digg",
-          "published": "2026-11-28T13:16:06Z",
-          "summary": ""
-        },
-        {
-          "title": "Bad News for Anthropic: OpenAI Nearly Matches Claude Opus 5.5 at “Under a Fifth of the Cost,” per SemiAnalysis",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUEp1WEV3OG1pVGhsbzI3NmhZS2gwN1o0QkZ1cUVjRm41Qi1YdnpFMzJCQ0xMVGc3QV9QSzNQQlAwZHlVcDlfUXRUbWVIY2pCTC1xdXo2R2g1ZFdTb1RLazlxSFlNWDNac1FFekpyQjlMdk1WMmNHNkdDaVBMbV94Qk9vNllOR0p0Z3EtM2xSWjlHMjRLSk01QURGdkMzeGVOWnhHUXlEelVFVm1rMUEyTDgtSnNPU1pVRmpRYWdSWjEtVDRhNWJTU3dPbm5fUQ?oc=5",
+          "title": "Big Short’s Steve Eisman: 70% of Microsoft, Amazon and Google’s AI Revenue Is From “Just Anthropic and OpenAI”",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPNWRxM21UTjRYcHNfaXNSMVJpTTJoX1hOaWJiRHBWek1oVGpSQnVEbTdCNDlOSVBhcEh2NjNLVkVxczFRLXExRlZJM2Z0OHlQQTBNSlloWnozRHVVZ1IyOFRSaW1jSTNMX001eGdUMWZzQnpIaXA0WmIxN3FpWDdTZkFvNXhvcE5QYUJVV0VFRE9JeFhMbXJjOEtkcUZfSnhBLVgxS0xwWVB5SlI4T1hVZkZGalB2NUM1bGc3VWhZOGtfbGVLN01tSmVYSTA4RzNHOUtHcnFSQlF2RTFZT0FhMmVkRGl6ZUxLVTlfUENZczNFSDVGR0JVTzVPeWlaWXc?oc=5",
           "source": "TIKR.com",
-          "published": "2026-11-28T12:18:46Z",
+          "published": "2026-11-29T11:36:55Z",
           "summary": ""
         },
         {
-          "title": "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOa0p4QWdjN1VOcUJBaUZCQjRlRU1DWlJUVi1VWHZ0SmRwdWRTVGYyVm4xNTNzaXpsMXlocGhNbEJpNmE3Y0Uya05wLTF6c1dkczlzcENRNnIxZGNfcVNkZXFycDdBaUZTSnFKVmVVTUF1Nm83d19SUFpXazFsTUVMeGVHSldBSUtMcUlsVDZUd2poQUJ2TU01R0pLRGNyN3dvWVp2T2Y3bHowUmoydlBQMmp1NWk4V2MtS0hpaHVxNE9BbTZka1l6anNQWXY1ai1B?oc=5",
-          "source": "The Decoder",
-          "published": "2026-11-28T11:12:30Z",
+          "title": "Microsoft, Google and OpenAI Lead the Ethical AI Companies",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaTZsWWJWTXJqNXJLbUlnSVV0TGotMHNlb0pRZGx4NklYLTBmbDVUWWpUNW1Bd3JLT3FCN0g0eTFqUkdUUlNsdVFjdFM4R05FVXVpSTRiTkhJeEc2aDJ5U1JzTi02ZmU4UXJUNHNEcTZFcEV4OTI0ZFc1UjdkVEUwVm9ZVmthTEdueElUbW1uRmg1cDN3anhR?oc=5",
+          "source": "Sustainability Magazine",
+          "published": "2026-11-29T09:21:32Z",
           "summary": ""
         },
         {
-          "title": "Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNU2lqQlhlRHFGbHdncGpUY1dpaGZtMmNWQlhiT2hrWFF6WXEyd252NVVaOVJaejc2WHJ4c3RIVVJDWHFrT1ZsaWpKX3R0S1liRkZoWjcyQkdjQUcyck9CcDZxSzV5MmNBc2VIX2I5cnFzY2pCckZQZ1UwRTRYN0luNGtDb0lqeXdwaWxWMXhJYlRhaXM3RU8xTnVFUWJIRmJXSmhERkp2d1RPNzZxQV9BM25CSG9LZGc?oc=5",
-          "source": "The Decoder",
-          "published": "2026-11-28T10:48:18Z",
+          "title": "Musk Calls Cloud Giants ‘Slowpokes.’ What It Means for Amazon, Microsoft and Google.",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWkFITkJlVlpRVnZiQXJ3VV95Sk9aWGEzXzFyUVc1MVZtQ1U2NWp4QzJQTUlPTXZvaUx4NjRnTVNqVDhPMmpmRl9OaUFwOTlKczJpQTV2SGg1cjRyXzVsT1ZSRkxKWHYyOUo3Qm1TeWpuc21VdkotcnZNcVgyV2FxM1RQa2ZyMWtma09tN2M0TGZHTWI2endoa2pDZTJVYlBwNXkxNUhlSUQ3UHkwVkpTTVZnVmFsd2xBVFR6YXF0M0s?oc=5",
+          "source": "24/7 Wall St.",
+          "published": "2026-11-29T14:17:00Z",
           "summary": ""
         },
         {
-          "title": "Anthropic denies Claude sabotages AI research, explains what is actually happening",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPNU9JM0RJSVdZQkk5ZHo5TTEweS1rUklpV1g4ajBOUFdQRG43Qzk2azQ2OVV4TDJIMGRmS1l4aXBmdWRtaWoxeE9Sa1ZQQ0VvUXBHLW1VV0xvVFVRZHdRMWN4R3NFNXI5UW1nRGZ1Ty1IODVjUVZrY2ZVTEpCTFB6M3QzdEZNSWFCTzhzSnZMVGhaR21JdlNlampKWFlITjFvcXloeEY1U0lUQXBRclVsVDdYS2I0WkRLdC1sNXYtZlZzVkd5RHZyMDZKMmxiU0tlNGtnX0UydWZVZGtHaGhXeTZ30gHnAUFVX3lxTE9ZSFR3UGVYczlLZk02VGNDQ213MjRvWkVHUmYzVVB0blNnWDk2MWNublV5dUlDVGlsWFFBT2lEWFAwMWltRzNYNnQwOUhRUUpDTlIzWk90Z2dUOGNscVAtalh4V3Mxb1pYMUEyelZPcVJpTzVSbHVienRpN1NwZjNaYV9FbjEyT1BVb0ZsMlFzX29kZ3pWVHlhQjdIbnl4aEJvZ2UzM0RYa1BvV2Y1TURNTnpLNS0yc0J2T2swVjZLaEN3Ny03WW9lanBLVi1Ob3JkTi1Oam11STZtVDI2ck53MS0tMDlaQQ?oc=5",
-          "source": "India Today",
-          "published": "2026-11-28T09:06:10Z",
+          "title": "Anthropic rejects claims of Claude ‘sabotaging’ AI research and development",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWm1LQng1aHNFR3hES2Vrb1N4R3dybW5JVkFYVnR1dncxWmc5MzFXMXQ3clZQc0NSWk5NbXZYX1hkWmRPWUlSUVJVRmFkTW1zMzlWSUdNRFdUMVRIOGduU1hoZmkyMHVCZ3JNb2I0YnI5TWpha0l5YjJCaVVEOXR5OVEyWWNPWWpza09tcE94ZnFSdC1SR3M3cW1kWE1Yd245a212Qk5tcDdFRWFHWXIwNG8xQ3VDdTZEeTNMb1hTMGN6bmPSAcMBQVVfeXFMTVptS0J4NWhzRUd4REtla29TeEd3cm1uSVZBWFZ0dXZ3MVpnOTMxVzF0N3JWUHNDUlpOTW12WF9YZFpkT1lJUlFSVUZhZE1tczM5VklHTURXVDFUSDhnblNYaGZpMjB1QmdyTW9iNGJyOU1qYWtJeWIyQmlVRDl0eTlRMlljT1lqc2tPbXBPeGZxUnQtUkdzN3FtZFhNWHduOWttdkJObXA3RUVhR1lyMDRvMUN1Q3U2RHkzTG9YUzBjem5j?oc=5",
+          "source": "Storyboard18",
+          "published": "2026-11-29T13:01:02Z",
           "summary": ""
         },
         {
-          "title": "Anthropic Keeps 80% of Recent Hires as Meta Dangles $100M",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZE5qVHNXMTBDZkI5S3gydWNCYjVkM2QwSy1PeTJnQm1wZDh6Ry1icFZkWndraTZEN1NNaksyb1RsZ2plemNiTFlOWDk2VTZmNHF0VkwwOHpKMjdlelRrVjdTNkJzTFV6WGlyT01tdUZudUJPaEhKa1lsM1RBVmFIb0E5Smc1QU1nMEl3RE1mNmQ4cmpVd01mYnpB?oc=5",
-          "source": "shattered.io",
-          "published": "2026-11-28T07:00:08Z",
+          "title": "Anthropic: The AI Model Moat Is Here",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBGQ2tqaDZGVXlUdDR4WmU2WjBfdVFLNmNJeTJuMGw2cW5IOHJnZWdBTHY3THd2TWpxSXJmQ1FQaWx2VU5IY1BNVWlVS1VVS1lhQzVtaXloaXpQVzE1dDZWQXpoeERfU2Q3NXZYdTRFQ1k3MlJa?oc=5",
+          "source": "UncoverAlpha",
+          "published": "2026-11-29T12:36:14Z",
           "summary": ""
         },
         {
-          "title": "Anthropic shares tested in first weekend of 24/7 trading",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9xMk0xNEpCS29zU19IM0RCWFBmanVnWndIQUFTR2psdlBCZjlBTmlCa09wMml4RUoxYmZuRkJocHF3cElZMHYzaGFzdmRib09FVWE4ZmFKekE5QWF5bkZhSlF4QXFONjZNVzZUYTNYOVNwZzVKNDhQMThpSQ?oc=5",
-          "source": "Crypto Briefing",
-          "published": "2026-11-28T14:20:10Z",
+          "title": "Meta, TikTok And The EU Are Funding AI Tools To Detect Anti-Israel Speech",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN2lET0lkenBERkNRZnFBOU1YaDVyWUdJQVJZTXMtcXFuMlRSQW54MWluM3dXZklxWHVBN0NSYXFZTUpMNnlQbVpVb1ZBcS15Q0R5c0kteE1lYVZyTmhLRGNEUzU1eFRBejZLOTRsYjJXdVVTdDNoZWUwenVYOHUzbmVjU29PWGc3MkFwdi1SZ2NmLXl4M2hsZk15R1VwRnpHLVRGSE1kLTkyZTQ?oc=5",
+          "source": "ScheerPost",
+          "published": "2026-11-29T13:56:38Z",
           "summary": ""
         },
         {
-          "title": "Anthropic employee pushes back on claims Claude sabotages ML research",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE10clNkcERWTHpXdGpMVlFhUmVhUEx3d0c1NzJ5eFBVcW91UDBKMnpJRjlyeXIzVlJlbWF2bGFfbnRzTlltM3ZNcnJ1clowaG1PTDBzbnplYkFiU3A4WWNKMUhyaHdySlRWMklzUjVYYnoyeWhBcHRZ?oc=5",
-          "source": "Crypto Briefing",
-          "published": "2026-11-28T04:40:39Z",
+          "title": "Anthropic's S-1 Reveals Up To $120.5 Billion SpaceX Compute Deal",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb1psSDhRMWthajBGbGcxQjhuUXZqNlpaN1dFSUNDWGxyYUQ2SU96dmNjemZmRHJhX0pHVTlWcV85Nko2MWROMzl2dXVhUHhMOHEtU2VFZ3B3XzE2U29IbFJtQmpJbWhpeGtrSDFveVo5dW1EUDdmWHRfa21pOWRJOUZqZjllMlI2dEJ4ZXhVY3VaZmYyZGh6X0N0akVsQQ?oc=5",
+          "source": "BASENOR - Tesla Accessories",
+          "published": "2026-11-29T12:03:49Z",
           "summary": ""
         },
         {
-          "title": "Investors Ignored This Little-Known AI Stock’s $200 Million Anthropic Deal Last Year. Now That Anthropic Is Worth Over $1 Trillion, It Could Pay Off Big.",
-          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOQnRaOUs2d0lraERwN1BxbldEX0w1ckhNSXRCTGdFTWdJejNfVG9JNmhKbTJBMVNRQ204S1F3R0hCX2ljRTZRYlpfUUFGOU1sSVhKeENvVnloU0c1NmNYbEdULWFET3J4Mi1nVDRIU3lMLXZaTWdfUHpBU0E1T2Q0bGF6V1l3UFViQ19mT05hMjJIMmtWdzRYdk9ZLUIxUlBHM0FnSklDSXdxb1BuZ3lmVHVBenpYNnNrVmQ2bWlsSWV1RWE5clFTNGVxc29zMG91VTM3UUtkWno3NlI4S1Z2RTVZUWxHeGFaVXBRdVlpeUpEQ3FHSkh1TUgtVkdsczZhVFFGRXBLaXdGUmw3YzJqNUVuVHl1UmppZXVj?oc=5",
-          "source": "Barchart.com",
-          "published": "2026-11-28T14:00:03Z",
+          "title": "China Telecom open-sources a 285B AI model trained on 8,192 Huawei chips",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQR2ZUdFhoaUZ0QjJ1aVBzS1lYTTJDQS1WemI2Q0RoRzRObW05QmRPaUh1SFlkR0doS2gzTTlCQlc0TXp5WW9XLTZhQmRONjd1bk92amdGN2hXQXZESW9KNXQyeDM2U0Y5VWdEc0k1QS1tcU1rRGdpNEVwVTNjeTZ4c1Nrdm9PN0d1QmdRcXd5X0p4TnV2TGs4?oc=5",
+          "source": "MLQ.ai",
+          "published": "2026-11-29T13:26:36Z",
+          "summary": ""
+        },
+        {
+          "title": "Japan’s Sakana AI Targets 2027 Launch of Homegrown AI Foundation Model",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1JSUh1N3JsWDFwa2ZNRTE3T2hIcl9VVjhCcHZXbmFEckN3SXFsUmJNN3E5UVBaakhJWS1kaG1DMmxqZ1c1U1FRVHZ3amJlSWt6azM3cUpCMXk4VXNpb2RKWUludUJ3LTF6Z040NTAzRllvSEJtY1Njaw?oc=5",
+          "source": "The420",
+          "published": "2026-11-29T13:24:42Z",
+          "summary": ""
+        },
+        {
+          "title": "China Telecom trains AI model on Huawei chips as US tightens export curbs",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQT3RjS3NTNklZNmJuemxqVWFyNG5GcmMtY0R6SDFtOGJFeUg1ZHZuMERMZmsxcXREV0s3UkpEamNuT3hTOEFHMWxyZXRuQkUweXRXeFJXOGhvc2RIZkwzdWtwTFRGUE5aQ3JJMkY4Y3llVnc4N052ckZRQVRzTHR2WVlzcE1JcHpWX2N5VU1EZWdPdVlmTEc0VTF2dTFjcVpxb1V5aTVXUmE4OUs0UEVPQ2ZwYnRaSFc1blHSAboBQVVfeXFMT3I4TUJjZ0JPLUFDUDF4cE81aE94ZGtUVzEyZlcwUFNMWjZtUXM2V0xWdGlZbE5aQllhbERES0xkLVp4TWZtMXFTcWdfUmNfQlBhOWtRZ0dKZGd1V2d4bVFFM2lpMHFVQWlsUXJjOFh6b1FKNmxlMlk5bURHNGRHd09fOWxSVGd6N2tISWd3TTExZlJBejNOUi1BdVM4ekNLcWFhQWhQRWpUVW10SEhzSzd3dnZoeEsyZ1B3?oc=5",
+          "source": "South China Morning Post",
+          "published": "2026-11-29T12:58:29Z",
           "summary": ""
         }
       ]
@@ -86,10 +86,24 @@ window.NEWS_DATA = {
       "more_url": "https://news.google.com/search?q=AI%20%22small%20business%22%20when%3A7d",
       "items": [
         {
-          "title": "New Book Explores 100 Digital Marketing Revenue Strategies for the AI Economy",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOVpqWXNHWXdJS2YwMXQ1R1VaY1owclg1Yk1Bc25BWmpSYUgzSVZDNjNGSlpPZUxzY3VjS2U3Ymk2bDlrVG05U3JSZk00T2cxSWxqMXJWVGdRZktFaGJKQl9idlNmdDFMdHJFN2lULVFNYVNnVHg0cGxNdkg5UURCaU9rVzB6aVktX1h0QkxVOXY4dmM2YlVEZXVweElmMENEOEhDUkc5Wm5XTFZYTDVVTnhyNA?oc=5",
-          "source": "citybuzz -",
-          "published": "2026-11-28T09:26:09Z",
+          "title": "4 OpenAI engineers and a product leader reveal how to get hired in the new era of AI coding",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdFBldmtnb21TTF9OWUgzUnZGZHRuTFdiR1FOQkV5VGlLZ3BzS0lVcTIxT1c2cGFlMV9Na0xxakZ0cXI0QzhXZHhha1JLZVA5Wm1iWnZYSzNOYkJnUkdYcjY0ZjhmVndxWnFRcnZveGNOUG5tS2RBTjRubFRmUjZkNDFUa0J3V0g2M2RCMDVn?oc=5",
+          "source": "Business Insider",
+          "published": "2026-11-29T10:00:00Z",
+          "summary": ""
+        },
+        {
+          "title": "FreshBooks Brings Small-Business Financial Data Into ChatGPT",
+          "url": "https://smallbiztrends.com/freshbooks-brings-small-business-financial-data-into-chatgpt/",
+          "source": "smallbiztrends.com",
+          "published": "2026-11-29T08:45:52Z",
+          "summary": "Discover how FreshBooks integrates small-business financial data with ChatGPT, revolutionizing the way entrepreneurs manage their finances and streamline operations. Learn about the benefits and features of this innovative collaboration."
+        },
+        {
+          "title": "KT Launches Soma AI Marketing Service for Small Businesses, Easing Promotional Burden",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqU1g2ZlVNOXQ0bFZSNTJkZEJqc0FvbzB6OXNiWEs5TnJXNWFPTm9WVmtVY0lzcVZoWDBadVl1YV9HanBia0lZYmZZVUlyVVlldEpKamQtQmczRTJwRWc1T1g1N00?oc=5",
+          "source": "아시아경제",
+          "published": "2026-11-29T03:44:36Z",
           "summary": ""
         },
         {
@@ -100,59 +114,45 @@ window.NEWS_DATA = {
           "summary": ""
         },
         {
-          "title": "How AI tools can help Welsh small businesses launch online stores",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUFgwYUhRalFMTXF1RC14OW1MSWlDdlVEREZlSWZmRV9MRGQwUGg2SUl4cEFVSTR5N1piU2I4Sk80WE9GQ3N5Vmxta1ZOb05ReHRxbE1jVGZ2QTdwTFlmcWk2ZktzZ3VCd09YODJLT3pSSmQ1Qkt5ZmRONDJPU1gwNmdrRdIBiAFBVV95cUxQdTNNNkVCeTNCNHFlb29zRGdJZ212d19rU3VOc3l0bGtPOTdwS05mRmtBOVA1bll0ZkpCVjlSX1Z1djNfWlJaS3ItV0ZKWnZKZVg4Rkd1UmJ0bjZRdGZseWNLTGppOElnY0xhbDZlMF9vTkcyYmRHb0xGcWV5OWZfS05RekJPdlhy?oc=5",
-          "source": "Wales Online",
-          "published": "2026-11-27T23:24:00Z",
+          "title": "South Korea's KT Launches Integrated AI Marketing and Sales Analytics Service for Small Businesses",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBfV3lnQ1pKNWFxQmlXajQ2Mjd0eGNnSmYwTkJlZ3RWdnp0QUkxcnJ2WDFGYTg1LXJob19abVItc0hHTVh0cE9hUlVEb3JyUGU5ODRTekw4SXI5QlR2S3VXQTZMT2V1S0poRTd2cXM5OWZZSWF1Mmc?oc=5",
+          "source": "BigGo Finance",
+          "published": "2026-11-29T02:05:00Z",
           "summary": ""
         },
         {
-          "title": "You can fight back against AI this Christmas by shopping at local small businesses",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUG1LUWZLSE14ZDFnRFJ5QTBNeDJXRk1yUWdLR3gtY3BKeklZVmNLWVNyNDhVY2Fkb0FSTktkQXp5elRxZUd0Zm9pek51ak5UU3NYTmdRTnA0Q0VEbGF1WFhzR3BCZEN1dENtcFJodFByNkNpRmNiUDRGbmktX1BpWlA0cjhTSlREZjNkc25ZZlN0dWtNZlFwSXdrY9IBoAFBVV95cUxPSTZYaHdKVWVZZXUtWGllVXdJeWhNUzB3UkRta05WTDh5UFdlbGJpQjNBVm9JMC1XZHNmc3RWNVJ4Y0FMdVFkX25aaWdmbHJfNk42SUFXc0NMbVBvQzhaTXFubVBvYlFDdzVOYkltc3lIVjJNbGRjVGM0elhiLU0tY2d5aHFkR3pZSlNGYlVaSjBsQ2V6LXZFM09rMXJMQUx1?oc=5",
-          "source": "Fox News",
-          "published": "2026-11-28T12:00:14Z",
+          "title": "KT Launches AI Marketing Tool for Small Business Owners",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVGNFN2VUUFg4MWFPX3E4dzBfMk1fTXQyX1Y0U2JncG9JQ0dlTHd3eU1RZ0pEZ181T1VhVVZwOUZZV01sOW1xb1RLV1pYODZITk5RWlZoWTF3cE9jY1Q4UjNWaDU3ZFltVmdhMlZQQUxXcmpKUHItUDRFUVJFdkJ6TlNsM0VVZ0ZDR3BuZkxjdjUyeWNpQjRzUUoxekZ4M28?oc=5",
+          "source": "Seoul Economic Daily",
+          "published": "2026-11-29T01:53:35Z",
           "summary": ""
         },
         {
-          "title": "Only 24% of Andorra's SMEs Use Artificial Intelligence in 2026",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaUZMalZWVHNtTTVFeXlySHcyZWQyUGNod0hFa0twcjRWSGJhZ2NFRlB3TXVrOWdSMVBodW1jQzFMZG9SRFlkdHNWdTBaOVhJWEYtTk9RbDJCd2xRZVRGRG90NjZDRjFQWjQ3OFpseTJmR3J3Wmk3LVFUVFByVVR1VHpKZWRrWk9JeGNkYnlqTy1XTG9xOTZR?oc=5",
-          "source": "La Veu Lliure",
-          "published": "2026-11-28T11:19:07Z",
+          "title": "New Book Explores 100 Digital Marketing Revenue Strategies for the AI Economy",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOVpqWXNHWXdJS2YwMXQ1R1VaY1owclg1Yk1Bc25BWmpSYUgzSVZDNjNGSlpPZUxzY3VjS2U3Ymk2bDlrVG05U3JSZk00T2cxSWxqMXJWVGdRZktFaGJKQl9idlNmdDFMdHJFN2lULVFNYVNnVHg0cGxNdkg5UURCaU9rVzB6aVktX1h0QkxVOXY4dmM2YlVEZXVweElmMENEOEhDUkc5Wm5XTFZYTDVVTnhyNA?oc=5",
+          "source": "citybuzz -",
+          "published": "2026-11-28T09:26:09Z",
           "summary": ""
         },
         {
-          "title": "An AI startup killed its job interview test because 'everybody was cheating'",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQN3NvdW9Wd24tRXhTREhfOE1oRHpJTmo1NDRxSEdwbk9ZZ1FDNzdGV0lLOUlkaGNLTEwwV1hqaUFTNk5vMVFKUWtMb3d1aEJRN1FqazQwQ1lZLTJTN0cxOHBOcFZBNVg3TElGS19PR21YWXVIdHFFckNfUU1KTWlLR0xVVF9zd2NoYUloRXdrVngwamYy?oc=5",
+          "title": "KT launches AI marketing service and revamps sales reports for small businesses",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZHpLdXZUTUdOdHhuTHlKY0otVVVtMjB4bU4yVnlwUXdLLVQxWG9ldWI3ZWUwOEdmOG1wUUF5T21GTk9uUHcyY1RIWjF2U3h4aHVGQV9pM294VFlMMTBXZkJRcEZRTUF6Z0tFRVliSmREV1h5ZHd3TktnbmFDMktwejZ4WGhFTkY2TGUtSkhR0gGOAUFVX3lxTE9kekt1dlRNR050eG5MeUpjSi1VVW0yMHhtTjJWeXBRd0stVDFYb2V1YjdlZTA4R2Y4bXBRQXlPbUZOT25QdzJjVEhaMXZTeHhodUZBX2kzb3hUWUwxMFdmQlFwRlFNQXpnS0VFWWJKZERXWHlkd3dOS2duYUMyS3B6NnhYaEVORjZMZS1KSFE?oc=5",
+          "source": "Chosunbiz",
+          "published": "2026-11-29T01:08:00Z",
+          "summary": ""
+        },
+        {
+          "title": "SMBs with AI talent grow faster, but just 6% have workforce-wide AI skills: Study",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbFpaRXJWc1lIeVBtd1NReklBT01aZ0ZzZG8tWnI4VW40ZV96MFN5R1NIeVh3N0NSUTA2dG5WZ2U0ZS1NeEhWLUw2MjkzdDA4RF9Xd2k3RjdMR3lhZURFLU45dS0zZ2x1M0dLOEhndmhIelZ3dF9VeVBHOFN4bENSb3Q4d21TM1NOWk5sS1AzZFRLZGZBN0Etbm9fNmtkZFJqY3NLZzhCN1JneWJTZWxzNDV0T1hsd0dMSVJwb2JsRdIBzAFBVV95cUxQczlwT0hKUzRHeVN5RDhBQlNDTnNlTXZWbEhsM3kzemJqbkN2enk2SUJhTHZ0WU96eWY5alhZNkptdHZqaHhGYjItWi00QWFhYk5MV05lYW9uVzFyOFQ0bmNaNnhkWlAzSkE4Z0dtZ0JDcUJ4emc3Qmk0a1VJNU8zNFpvYjV6VUs1SG4zOVBqTEVDcUw5cXZLeUFIaEdSYy1UQXZ4d1RWSmRsYWVRSW1jbkdoX0pTVlNYaHk5WlFXcWZVRFJpMzlHV1pxQTM?oc=5",
+          "source": "EdexLive",
+          "published": "2026-11-29T12:25:00Z",
+          "summary": ""
+        },
+        {
+          "title": "A key Ukrainian naval drone maker expects navies worldwide to swell with cheap, AI-powered vessels",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaHBoNnVMUnQtb3llaWRMUjBxRkZhLV9TREl4amE1RXYxYmQ2R1Y4VEp3T2RTQzZrZ042SGoxd1Rxa09QVUdSUTBCcHotRmRnVG1BZTdvUm9tUFF4QjVHMlZzeEJMOTluN0pWQXY5T0gxTnllbDdSRFdGXzdlMXNHdnBBSGdLdzB3MUEwQzdZSVI0cXR3Z1FQMWxoMGVBQlViTzdneFlnOA?oc=5",
           "source": "Business Insider",
-          "published": "2026-11-28T10:53:00Z",
-          "summary": ""
-        },
-        {
-          "title": "Empowering Her, Transforming Africa: The Role of Artificial Intelligence in Women's Economic Independence",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPLVp5bEI4WlhIUXNjc29mcXNJRzdWNjRKeE5ScVpSVkVvSWFDck1mT0dZSzRzckZTQVdpMldEOUhONThnM0h6UXhuZjNWV0ZaZjZJdjdnSlBObzhjdVQ1SmFxc1pWQ19MNXpDZHFHbTVFd3VhWWlmVm9HbE1EODlUd2ZqT0xlWjE3eWF2RGc2b0pVcWJfUkHSAZYBQVVfeXFMTy1aeWxCOFpYSFFzY3NvZnFzSUc3VjY0SnhOUnFaUlZFb0lhQ3JNZk9HWUs0c3JGU0FXaTJXRDlITjU4ZzNIelF4bmYzVldGWmY2SXY3Z0pQTm84Y3VUNUphcXNaVkNfTDV6Q2RxR201RXd1YVlpZlZvR2xNRDg5VHdmak9MZVoxN3lhdkRnNm9KVXFiX1JB?oc=5",
-          "source": "Modern Ghana",
-          "published": "2026-11-28T10:01:00Z",
-          "summary": ""
-        },
-        {
-          "title": "How are local Colorado merchants are competing with AI this holiday? They’re not.",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1WQ1g0YVNVRTdTcEk4QWNLX3hFY1FJVGZfMTQtcXIyTUJwUkY2M0pKQmdIWHVhOHl1R2FCSUZvUEd0dk1tMUkzSkFZRTkyZXlQTzh3TWY5UW5iamZJMmFpdnBxN0pNNXlaeUZnSF9jSVdiamhqUnI2NjFkZTdadw?oc=5",
-          "source": "The Colorado Sun",
-          "published": "2026-11-27T11:00:00Z",
-          "summary": ""
-        },
-        {
-          "title": "UK small businesses overtake US in AI adoption for first time",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0zeVoxRDBXcTRaMW0xQ0RuRGNiM2pjcUxtZDFfTE1zZVJPYmpxZTBwUTFHVzlySHdsWXNtOTd3OHQ0d1puUHFMcEZpdFpUZFQ5Umh6S2o2eG9CdjQ0UVE3YmlWLWZSclZRSFEzWHRWY01WMzZBYmF1Y3pMTVk?oc=5",
-          "source": "ByteStart",
-          "published": "2026-11-27T10:54:34Z",
-          "summary": ""
-        },
-        {
-          "title": "Small business AI statistics: 76% of US Small Firms Use AI in Some Form",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PR1djc0ZYc1lpTlpXNURSSmtWYzB0d3NRSmZkUTB1cU95TEljWVNUTnE3T3BCNlNCMWREVGpwMFgtNEs4aFgwTkFRVWRyX0tiT0REbVhnVllKSDc2NklfV0ttX2dPRzF5aFE?oc=5",
-          "source": "AI Funding Tracker",
-          "published": "2026-11-28T04:30:00Z",
+          "published": "2026-11-29T12:13:00Z",
           "summary": ""
         }
       ]
@@ -164,18 +164,25 @@ window.NEWS_DATA = {
       "more_url": "https://news.google.com/search?q=%22small%20law%20firm%22%20OR%20%22solo%20practitioner%22%20when%3A7d",
       "items": [
         {
+          "title": "Lawyer fired after saving A$33k deposit awarded nearly A$50k for unfair dismissal",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUFhjM2hsalJvWmlqUFBXV1l0ZEhpVGI2VlNYRm1zUTlRS28zc2cxZnFNQ1hvLWl1X002NWNsZ0llSW5YcS1IVXk1QmNpN3Jzd0gxU1FDOTE1SGs4d0FSZHFsdGFhSXp1TGdqWWdrWlBmbUIzVE1paEh4dW1ETXBrc0FlTXkwZ2NWTzFPQ3BhbEFMOUtDdHVpUC1MMGFrVTFSOGphdUhPeUZGdw?oc=5",
+          "source": "FlipItMoney",
+          "published": "2026-11-28T23:50:31Z",
+          "summary": ""
+        },
+        {
+          "title": "The Analog Attorney’s 2027 Gift Guide for Attorneys Who Analog and the People Who Love Them",
+          "url": "https://www.attorneyatwork.com/perfect-gifts-for-the-analog-attorney-in-your-life/",
+          "source": "attorneyatwork.com",
+          "published": "2026-11-28T10:05:00Z",
+          "summary": "Scroll on for a list of Analog Attorney approved gifts that will have your retro-tech friends thanking you for such a remarkably thoughtful present. The post The Analog Attorney’s 2027 Gift Guide for Attorneys Who Analog and the People Who…"
+        },
+        {
           "title": "3 Words That End a Client Relationship Before It Starts: ‘Let Us Know’",
           "url": "https://www.attorneyatwork.com/client-consultations-3-words-that-end-the-relationship-before-it-starts/",
           "source": "attorneyatwork.com",
           "published": "2026-11-25T11:37:00Z",
           "summary": "“Let us know” may seem respectful, says Dave Slovin, but prospective clients book consultations for advice and guidance. How you guide them through that decision shapes their first experience with your firm, and helps you close the sale.…"
-        },
-        {
-          "title": "New Hamburg law firms merge as longtime lawyer Randell Thomson prepares for retirement",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWDBMcHpLWnhrUVFEU0I1QllvS2NvaTBPS05CMFdBNlluZzRLeDlLR2hHZTY2UzBwTHJjbTFheExlLUI0aGRhNzNyWm56aE1MMGIwR0JNVlAwcEQ5SU05WS03Q0ZoVjJBMjg1TXBiWnV5aWthcWJrMVVSS3V6c3VvWXZWWDNNZkxqTEUzNHVVcHpoSVhsNzBxVXdjXy00M3RXV0draVQ3YXc2d0pnTkdGUExrZ3o5VVJUTlE?oc=5",
-          "source": "GRANT HAVEN MEDIA",
-          "published": "2026-11-26T16:49:55Z",
-          "summary": ""
         },
         {
           "title": "GROTH LAW FIRM SELECTS NEOSTELLA FOR ITS NEXT STAGE OF EXPANSION",
@@ -192,17 +199,10 @@ window.NEWS_DATA = {
           "summary": ""
         },
         {
-          "title": "Atty Can Deduct Plane Expenses As Biz Costs, Tax Court Says",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaDlEd0owTjlfU0RjRmR6dnBtM0VON1oxV1JlSUhJRlJmTUJ2OVpfSXk2SHgzQVl5VEg3U2RWank5eUJsN0V6YUpST0E5WDlMVzQzdnplN3hsc0dXTVJ6cjlLR2pYdC1PaXlFck5iVjR2UnNWaUFqSEJGV2JUSnk2NDBPbmd1eW1vSnpnSGpSLXgxamY2bUZiRkxBZWItZU3SAWhBVV95cUxPakdFNDdiY1B0eFhjNFlTcGV6NGhaaWFGWlVuTjR3NUwwdnZkZHVPd1dSc3F4bHlSMGhYempJWWdWYnBqVkZnbmZUTE1PenYzS0RkN0luSmFrTHpjVERyVkp0MHhUbmRENQ?oc=5",
-          "source": "Law360",
-          "published": "2026-11-24T22:24:07Z",
-          "summary": ""
-        },
-        {
-          "title": "Ohio Lawyer Suspended Amid Fake AI Cites, Unpaid $647K",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2MTluQ3lZc0x1d1JUWDRadXBjX1FWcUtpMDhmZVRFZmhPSjE4aTZnUU55cWpGeGc3NWgyWVd2UVBJZWVkTEVRaDVuVjV3UEdQemhRdzduM2hZY1BENXfSAV5BVV95cUxQNjE5bkN5WXNMdXdSVFg0WnVwY19RVnFLaTA4ZmVURWZoT0oxOGk2Z1FOeXFqRnhnNzVoMllXdlFQSWVlZExFUWg1blY1d1BHUHpoUXc3bjNoWWNQRDV3?oc=5",
-          "source": "Law360",
-          "published": "2026-11-24T21:55:00Z",
+          "title": "Eden King Lawyers Reports The Increasing Demand for Family Law Services Across Greater Sydney",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQktiSWkxU3hNR2lFR1JoSGU2RFZrdWhtUnUyY3o0V0RDYkdHZFZWa3lMLTJZLUZtMU5DYUlfS00zdk1kNmNsOWhGNl9VREp1Yks4aGpzdEZ2bEZucGNBSFRra2thVmhtZDZSWG4xV1lGVFpfR195bERWbllGcjFqTnhGbDl2dGgwYnZUb0dtUkRDV3BiSHRmOWlPZERqSGFhODJKNDV4UXMwX1lRMk9FaEhNbWxnTjUyN3A5SjgzVW1ycVBTUUtkSl9hU2djeHBWY0pCa2U3WTg1YUdvamJRaQ?oc=5",
+          "source": "Newport Daily News",
+          "published": "2026-11-24T23:13:29Z",
           "summary": ""
         },
         {
@@ -263,13 +263,6 @@ window.NEWS_DATA = {
           "summary": ""
         },
         {
-          "title": "Legaltech Latest: Clio v ROSS, OpenAI opens up Astra for Law & the battle for AI talent",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZXl6Ykk3ZV9KR040dDhFOFc2dDdkVzB6RklzWkpvbUFQc2tNMnA5OE9yNGVYNDE0MjlfNjNKRlU3bWhzbEh5TEVqV1piQk85TWZkWUFtZnFpT2ZXa0h1QlQ5MkhOdVl3TWYydkVpZHNOS0Z1QmNQSlFoVmlHeXE2WjZFRF84SzlDSjRrazhHaVVOZzZrV1JiNUJxcXBOLWZMRjA1WUF5ZmVRY1N6MjdQamd3?oc=5",
-          "source": "Legal IT Insider",
-          "published": "2026-11-25T14:31:31Z",
-          "summary": ""
-        },
-        {
           "title": "Lord Hermer: The Former Attorney General and the Rule-of-Law Rows",
           "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4xZzgwRjJRbEF0d1cwcnlFOGNXenQ4SGFfa0k1U1FZRHN2OUUwNFJ3aWduQXFjQjBDTnBwRl82UU5Sb0NCdFZZX3RuNzk?oc=5",
           "source": "Legal Desire",
@@ -284,32 +277,11 @@ window.NEWS_DATA = {
           "summary": ""
         },
         {
-          "title": "A More Measured Approach to AI Fluency",
-          "url": "https://www.artificiallawyer.com/2026/11/24/a-more-measured-approach-to-ai-fluency/",
-          "source": "artificiallawyer.com",
-          "published": "2026-11-24T07:42:08Z",
-          "summary": "By Peter Duffy, CEO, TITANS. For years, legal tech adoption was measured in licences and logins. GenAI added prompts and tokens. This data shows who ..."
-        },
-        {
-          "title": "The new hot job in law doesn’t require a JD",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOW5oNmFVRFFWWDZlWTRhd2EzS0RsdE90aGw2amxsVU9yMlBSWVowdGxoNE9pSUdBX3lIUVIxd0EwVTlVSkZBMjlGVHhkNnVyMVJSWk1oRUREMlhqVm5xLVJwUDdzcUYxYlhYMUk1ZnBzbUt5UXhBd3NVUmV0Z3RKMGoyM0R4Y0Zvdjk5bGs4WXJLM2c0RXhpSnNvNld2SHpTLTlra0QtY29wSE5SQzlNVmpZUVp2ZUVGQXdZOEVRdmtkM3R1VjA0emJBMHlJZGxxZjY2SU9laE1vQ18t?oc=5",
-          "source": "The Seattle Times",
-          "published": "2026-11-26T14:00:02Z",
+          "title": "What effective AI change management in law schools looks like",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYlZQMWpyU0pYRnBNOUxtNzlRSmlvMmt2RllUZWJsblpuYmdSNllLMDhDQVJELU9TOHlJUXdTdUt4UTBPRktsOTBENW9qdlc3WTNjS292ZU1yQlNQeEZ1Y0ZUajc2UlFxMEpVUjlFbmVIY3l1OWJaVzFYdU9YTWoxZHNibmJWcTBwYkE?oc=5",
+          "source": "Thomson Reuters",
+          "published": "2026-11-25T13:17:10Z",
           "summary": ""
-        },
-        {
-          "title": "Walton Launches ‘Autonomous’ Transaction System",
-          "url": "https://www.artificiallawyer.com/2026/11/25/walton-launches-autonomous-transaction-system/",
-          "source": "artificiallawyer.com",
-          "published": "2026-11-25T12:14:10Z",
-          "summary": "New legal AI startup, Walton, has launched what it’s calling an autonomous transaction system, which taps a firm’s past work – along with some human ..."
-        },
-        {
-          "title": "Simmons & Simmons Launches Lex-Ray Legislation Tool",
-          "url": "https://www.artificiallawyer.com/2026/11/25/simmons-simmons-launches-lex-ray-legislation-tool/",
-          "source": "artificiallawyer.com",
-          "published": "2026-11-25T09:34:16Z",
-          "summary": "Simmons & Simmons has launched Lex-Ray, its own AI-powered platform that surfaces UK and EU legislation, along with ‘linking definitions, cross-references, and amendments directly to the ..."
         }
       ]
     },
@@ -338,6 +310,13 @@ window.NEWS_DATA = {
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZVBxYkFlV3B2OXN0R1ktWlkyejZyLVYxc3RaaXRKTm55WHRyMmIxTTNZbTA2SGtLT2VZblhFVUVhME9vcVJoVklJS3JFUWVzMTdlN0EtSlZsQmZIeDNvdFdxTi10T2ptamZudll6ejFvdXNyMXNvYUlwQlBubGNxQlk0MGprNVRRNXgxNmlB?oc=5",
           "source": "Global Advisory Experts",
           "published": "2026-11-22T03:22:33Z",
+          "summary": ""
+        },
+        {
+          "title": "Pa. Law Firm Says Payroll Manager Mishandled Money",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWVBpclRyZEk2QTB4SGJjWlFFU1Nnc1c3bUVmYVdoS2JPS1g2S0tCR2dqOTU2RU1VeFhsSmd6blZqbDNaWWVVelVwZThhdHpuaEo2dS1YRzRUOGQ3V3VEZl9uU29qcXBHUk1ZcVZvanMwV3RmU21GVkctSldzc05EVjhkZW91anMtNXo2S3FzREY5cTNJRkVQVTJ2b9IBXkFVX3lxTFBJT2JEMVY2dTdqc2pqSG1EdVdBbWpEV2xkMDc5YjdXaEpFTzFfeDBzQlJKOWNfY2x4dmtSU1lyS0JkcDN0M1oxZ051eFprQ09maHlocjZTUURhdjFDcXc?oc=5",
+          "source": "Law360",
+          "published": "2026-11-17T21:21:16Z",
           "summary": ""
         }
       ]
