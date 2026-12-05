@@ -1,5 +1,5 @@
 window.NEWS_DATA = {
-  "generated_at": "2026-12-04T06:15:58.457739Z",
+  "generated_at": "2026-12-05T14:39:09.624936Z",
   "categories": [
     {
       "id": "top_ai",
@@ -8,73 +8,73 @@ window.NEWS_DATA = {
       "more_url": "https://news.google.com/search?q=artificial%20intelligence%20when%3A1d",
       "items": [
         {
-          "title": "OpenAI CFO Dismisses Concerns Post Anthropic IPO, Backs Investors Amid $45 Billion Cash Burn",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTW5PZHZPOFctbEFjTWpPcnRYZEhoV2U1ZUxENkxOTEZkbzU2MHZUaERKM2M5YnBsSnprTHdCVERhcURreWRlWm9MdWdhMVFQN0V5andQZ0NXSVV6bEpULTlCc0Qwb1R5VWVrMmVieS03Z3ptRTRtY0xES0FfZXlaT083ejZ5enZUN2t4OWpodVUzQkdOSEZWTk04TUszTlhTeHFMcWRlYWlVemYyOXJ6NTF3cmZaRXZhRnExLVVaSV9STXB6d2ZYNlFNeGJKSk1fLVZRX01LNHpSRnM?oc=5",
-          "source": "Benzinga",
-          "published": "2026-12-04T05:04:50Z",
+          "title": "Apollo Research Head Says OpenAI's Evaluator Pilot Covers Only 'One Part of One Model's Training'",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRjZJS0JjSmlqWjlzNUQ5LVJjQXI2UmVpdzFYRTVRaFJzNHVDeExnMDBuQTBhSzRralN5RXEzTWNna2VicFlKVWlacm9YWU1NdTN5NjNRRVhjNDAyeEF0VVg3OUFTN01Pdkx6WFdST3BrU1AyT2NjQXVRUmhZcDB2bWxZZTRZX1NsQ21YMkNHRFFPTVFpWkRNS0pwTWhuY3Rsb1R1ZHBIOA?oc=5",
+          "source": "AI Weekly",
+          "published": "2026-12-05T12:45:10Z",
           "summary": ""
         },
         {
-          "title": "The $200 Billion Post-Quantum Warning From OpenAI, Google, Cloudflare",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVHRZNUI2SEhVMl8yZWVleTVuell1NkhPSVNoaXk1Mkd4TTNrTk12YXdEbm9iNkdKdWNKeVlxMFFPSm9DWTNZa2l0cnBPM3hoRFFjaDI3cGJRd3czMF9pY2R1TVdXS0RCeFIxLWxVR2RTelZCb0s3UEJONW5neFFBdk9xVzNmd25VWFFrYlBzRUk1Nmt3Z080M3lvU29FNWNBdjktbTdOWDZfZnp6UWZLemRCY2ppWEZ6aE5B?oc=5",
-          "source": "Forbes",
-          "published": "2026-12-04T03:32:42Z",
+          "title": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVk5XTkcyaGVIbG5MVlExSUxGT2dSSTFfUjhwTjI2d1poX0RCU0wzc1Q0Snhxanl2VWJoNURJbVFkYmVaWnJ4YmRfYXBkMFVRV2VkQ2oxTnBkVFcxM2RmaGcwZklNTUFHVlpwVDMwUG9WUE1kRlFqVTFmaV9IOW1lc2E5dmNKODBseDZQSXIzZGRwbXdEd21saVFLT296ZDFhb29QMkxzdWR3cFBETVZNNnpSaERtQTV3T05FU1hyZFE0Y2JOeEtNaEV0OEY2U3VHRUVPM2pB?oc=5",
+          "source": "The Decoder",
+          "published": "2026-12-05T13:32:45Z",
           "summary": ""
         },
         {
-          "title": "NSA Asked OpenAI and Anthropic to Pause Cryptography Research: Report",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOb0NGcE9Dd3hwbFpEdU85VjVqWXlIc3lQTnJkMDg2VGFDTDZNNFZWRTU5QTdzb3dHdzFXV0VJc0RPMHZfUm5jM2JhaHRPQUk4dFdBcC1rZThkalFwTXotWVp4OC1WbnZjT2JOS1B5Zjk5QUJ5SHVDQUdMOEg1eHFGbFF4ZXYyQlZm?oc=5",
-          "source": "Bitcoin Magazine",
-          "published": "2026-12-04T03:28:55Z",
+          "title": "FT Reports Inadequate Protection of OpenAI and Anthropic Against State Hackers",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONy1FcGdubGtGWk5FU2R5UGxwQ2E2NVViclhoMUd3UDh0SnJPRHJ2Vl9FektTN3Vaa3Z6ODRya2V0YlZPVENBTTlwOXAwSzV5dHQtMW0xVVVQQjYtbVI1Y1g4MnQ4TDMtUVhQelNXQmFKMlo5WDNuTkVnN3pvQml3UkdqdHNqZW8wNlB6eEVZcnJMdlM2ZEM5WlBpMjRSTWdlZGlZTQ?oc=5",
+          "source": "ForkLog",
+          "published": "2026-12-05T13:20:58Z",
           "summary": ""
         },
         {
-          "title": "NSA Said to Have Asked OpenAI and Anthropic to Pause Cryptography Research as Bitcoin Plunges, Tensions Simmer Over \"AI x Crypto\"",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tcm42WkhXMDQwZGlLelVRcm4wVnVnbm1sVzF5alFaYjNFc1JnR0RTc2Z6LWQ4MFpNajZHb0NVRXpEdEJwV3l0c3BJemNwX3YyLVlBWGtkVkJqaWJ6YzcxNG42N1NJV29Cal9kRFJra053blg0NHc?oc=5",
-          "source": "BigGo Finance",
-          "published": "2026-12-04T01:05:00Z",
+          "title": "OpenAI Dots Bring Personal AI Agents to Users Worldwide",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DeHFxLWhDaFI2VEdaZUp1Q2NrY2V1d3U4a2lvNU5xMVpTcGxWVUtXRVd6emdEdWNYQVBYMzlZVDE2aTFPblhCdExhbDNKR3pxbnlGTDFSSW1QRFRINi04aGUxeDFkekNHYm8wWHRvZnBzUnh3bUE?oc=5",
+          "source": "Parametric Architecture",
+          "published": "2026-12-05T13:00:00Z",
           "summary": ""
         },
         {
-          "title": "Microsoft, Google, Apple And OpenAI Urge Urgent Encryption Upgrade Amid AI Security Fears",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOS0lZY3UwZk0tM1IxZVBMUDBzaHcyU0txdmJHY2FqZzJvQnlFcDVoMERVYjMzTk9laVY4ZU1wTVlGZVpLMFcwX19fSEFCZUtXTDlCLW1sNnJya3NLMC0yVHY3M0hjRXdNejlWTUZmWDAzMHV6d1VMZWhHQ1RwU29UMDNZbTZtWi1mWU1wMExTRTFCRFZJbmZ3bWVrbG5jRThEZThqTms4YzY1UkJMTk9NUllBRS1JMUhtd29XVWt0LXg2V0w4NXVkekhiRFdUWkIxOEctLVBjR23SAeABQVVfeXFMTmxaUkFRdVhULTkyX1VHTnZkYlRFVV9CTnE4Y3lOX1dtRkh5YTdUZWF3QXR5TWhNdWNSelRjVGZzSFpTMmtFZFdKUlNiVW9ISG9lSlY0TVZ1VEJWcjFBQ3NWVHI0SlE0NmFiRndNaW84dVJINjhONGxFclh3VWNHMkxkR3ZONEVFYlR6STRHcC11ZXNRa3c1NTdEZjNLX2ZXRVlzSkJQMkZMb2NiZHRaSmE4MDdVdDZOamxmaGNRcEFQUThPVWN1LVRfQ1NsdFJ6R3BzUW9HR3ZCekZSQU1ibEU?oc=5",
-          "source": "NDTV",
-          "published": "2026-12-04T02:39:04Z",
+          "title": "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors.",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOWV6NWIzYXNQbTAyY3BNNTR6bDVSR2VrN25wbXdGNG0yVEdHRWR6cTJaYWNXQ0VlR2l2azNCYWRuZ3pHYXNCVWk1a2liX3JabmVCUDEzRDBUQjdMX1dORzhsYWk1Tm9DYkhsb1Y5NEc0NmZPc1JkaTVmNFN0US0wWDV0d1BLR1FzSGNvdkVEZDlPOVVHRy1WdXlyM0s?oc=5",
+          "source": "Yahoo Finance",
+          "published": "2026-12-05T14:21:02Z",
           "summary": ""
         },
         {
-          "title": "Nasdaq futures slide 1.6% on OpenAI funding questions; nonfarm payrolls awaited",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbkdWWk5vYXpUX1JpMUpLZktmRVhrdW4wTjZrZEFDTXdnMmNVc0pnTXBjMXF6SG0yVkZoWlhUVDdtM0ZsVC1hazBRd0pXRXdKWE9IR0pXQVJ1M1BYWmZYYVZKSVpFZnN1T2J0Y2xfaVhTcGctbHd1dGNfUGVYeHhPRDFtYTcxNlAyeHJfS2owVVFsdFA0TnFMR1l4aGxYWVNuckdTR3pZTmpvN1pKelY0cHZvSVJSU0JCelFGRlNKSHd5Yi1VdVltVDB3?oc=5",
-          "source": "Investing.com",
-          "published": "2026-12-04T04:21:25Z",
+          "title": "Google buys land for a data center in Rincon, near OpenAI's. The mayor says he just learned of it",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ253emFTT3RVd2ozc3NzNWJnRUxyc0lPcERneTlWWFpFMUU4TWxQV2F2c2NpVGptUVdKVHdDTzB1VEl3eng5UHMtOWFPT0FxejlwX0NlcW9fODJ2NWZuQ2FON3htWnV6NTFsR1JuZ0o5V0UtYzRJU2oxZmtDc21GUUFEWVVSUC1FamdrRFV0cjFXbDcxNUZaTGZDV2QzdjBYcjJNWFh4TXBRUUYzeV9SYWNrbVI?oc=5",
+          "source": "Georgia Public Broadcasting",
+          "published": "2026-12-05T12:40:00Z",
           "summary": ""
         },
         {
-          "title": "Tech Futures Tumble On OpenAI News After Anthropic Breakout",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQU1djc1N2anpXOG1JNWRRbUdWYzBMU2RwVjloRTA2VDZKSldEeFVVblVOVTZyS1hfS2xoelk4QjZsRGg3S3NOVnFRc1lRdS1WcWtkZHFaaGc3QlFYZjczYUV2MHNxbUt0OHZDa2lUQmx5ak9yUEp1TEFEanNhVkRRSk9WSkZXcFJaWV9pX1VQdjQxUWZMX0wtcDRSeGxKcnJGZExJUkVxbE9aOXU5aHJuNFZaaU4xcXM5UWYtV3JyMVpPWU4yeUtRWDhjZ18zQV9WdFg0R3RjSElhbzhi?oc=5",
-          "source": "Investor's Business Daily",
-          "published": "2026-12-04T04:08:00Z",
+          "title": "Amazon unveils Ergo, a trillion-parameter AI model built on its own Trainium chips",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBqam1oRjFGeWc2WEJMOUd1ODdvUHNYQlIwcEVhQnhkSW1WQ1JqY3VXOVRjN3RPcndJSkJQQ0wwZE16SnItSGg5Y090MndFamtNUkVad1hxaW1oaWRFLXlEdGZIUGY3TVdNd2tfeGpxbkxwdw?oc=5",
+          "source": "Crypto Briefing",
+          "published": "2026-12-05T14:06:00Z",
           "summary": ""
         },
         {
-          "title": "OpenAI's annualized revenue stalls at $50 billion, nearly 20% below its goal",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOT3NhM0JxTWJlcWJheFV1YVhfM0lJQm9hTjlLcl9Ea0N2cDluazQ3VTJPa3RCbmVJVkZFemZJUDE1bm5BYkpTcHVzd3YtbEMwcU9yWTFtb1k4djdreUZYTTE1d05fRnVtcHpudWpCV0lfdWhRTVpRRGd4MVI0cjl3TXg1VmVLeHJWWExua2ozbk9uNkplNDNfcTJoRGRPSEhNallkSlZ6RmZwdmJGVGRLdXRB?oc=5",
-          "source": "MLQ.ai",
-          "published": "2026-12-04T03:40:00Z",
+          "title": "Amazon unveils Ergo AI model, challenging Nvidia with proprietary chips",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU0pqYmxBY1dUWTMxLWxORnFUVUxLNHZCLWpnWmE3M2FhdmZyX3RFZEx0d2xlUjhXRXNoRl9xS3ZDZXVaVzloZllGay0wNmpoOXZzQlBzNEZYSVBlTURoMmdYVjM4cEVCalJsWXU4MTVLR0xWb2lYUXNKbVFRc0ZMa2s0a0QybWV1VGF0eHpIbHp6eXJHa1FaV1VzSHhEOGc?oc=5",
+          "source": "Crypto Briefing",
+          "published": "2026-12-05T14:04:49Z",
           "summary": ""
         },
         {
-          "title": "Anthropic Joins Nasdaq 100 One Month After IPO, With Up to approximately $12.7 Billion in Passive Inflows Expected",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0zVjRpaHlvZkl2MkhqTHVfaVo3bm95YkxrTXhOOUFOcGFVdXA2SkJ1VE9BZEhwOTB1UDhSeWxRNGJjUDI5WVpMbWkzejc1NEZBWUhPTWN2cDAySHJOM2JyYkNGeU9WN3ZtSEF0Q1VLTnVwa1J0TVE?oc=5",
-          "source": "BigGo Finance",
-          "published": "2026-12-04T02:36:00Z",
+          "title": "OpenAI and Apollo Research Disagree on AI Evaluation Terms",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPV1RvTTdUSC1YOTVJRFdZdkFQbTZsVXl4Mkd3b05lOUI0QjA5bFdfSTkzVjhaS0lFQ01ab0hlOHlqU3I5bnFrQ1JjTmVLbEVuWU81SlFGNXhfcF9sb3VYVXdlYlpPczV4Q0pEWmNtQ2VkT0MtN3BFX1F2YTZyQl92cDhJZ1BwNmlDaGc?oc=5",
+          "source": "ForkLog",
+          "published": "2026-12-05T11:56:44Z",
           "summary": ""
         },
         {
-          "title": "Anthropic Surges 47% in Six Days, Recoups $500 Billion in Lost Value; Set to Join Nasdaq-100 Index on December 21",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5YeUtxMGVBcDlpRk9JMC1kLUhOS0xqR3gyWnY5VjI3RUU2eC1KS2pqUGJqeDRCX0VVUEVmeVhIdEd2LXhSZXA5N3dpVG5RMnJfZkVTNmhpVEJ0dTlyak00Y29XS3lpMGdZYU5OTkNkaDZSc0NFbmc?oc=5",
-          "source": "BigGo Finance",
-          "published": "2026-12-04T02:36:00Z",
+          "title": "OpenAI is leaping blind into its IPO, even with Anthropic paving the way",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOb0piTVg5UFJCeWt2cGFOazFBM2hnX2RqS1NVb2paSFI2RnpETGkzbkw4MmUwQngydUFaVFVsUWZvY2huZXg0ZVlvNDNYWWxpSlFPbGZoMkpUN2ozcE1UNDFRbTZxcDFXRUQ4V1BpYkJfYnhPZXJBdWhFczkwSTBrZndDQkdLVUZMeEhGU0w0UjBXV1lQVi1nQy1lbjVDc1RLQ1A2QktJQkNlTC0zX3FFY3d5WGs0YXJDcDNaSUZJSW0wYUJHVlZzcGQwMA?oc=5",
+          "source": "Yahoo Finance",
+          "published": "2026-12-05T11:00:00Z",
           "summary": ""
         }
       ]
@@ -86,73 +86,73 @@ window.NEWS_DATA = {
       "more_url": "https://news.google.com/search?q=AI%20%22small%20business%22%20when%3A7d",
       "items": [
         {
-          "title": "5 Benefits of Workflow Automation You Need to Know",
-          "url": "https://smallbiztrends.com/workflow-automation-benefits/",
-          "source": "smallbiztrends.com",
-          "published": "2026-12-03T18:31:00Z",
-          "summary": "Discover the top 5 workflow automation benefits that can streamline your processes, boost productivity, and enhance collaboration. Learn how to transform your business operations effectively!"
-        },
-        {
-          "title": "How AI is helping sole traders and small businesses save time",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVW1lbThfM1hOQ1R6MzVMcUxLT3l1b2NTWEFSTzNxVTVXU21tVmYyM19sT0hGblJQSTdPekRlMks0QUdfQlJiLS1ONlZndVpZR0ZGdUY4UHZMeEFqZDJJdU9EWnNUdUtvMUJsN3ZXYTk2dlRJUzFncWZ6M3UyQm5JRlFCZmJBNzAwUkVva093SHNGZw?oc=5",
-          "source": "The Times",
-          "published": "2026-12-03T11:30:41Z",
-          "summary": ""
-        },
-        {
-          "title": "SMBs are moving from chatbots to automation: Hatz AI",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPX092dE10OTNWWXE2Y0J5TmFvSl9qZzY5VlZDdG1kai1NZktQR1dFYkZxSU5NNVl3a3BxWGtMR003SGFGTWJoY1lja3FDbk5FUlRyZ0ZRNzl0T2wxM0JBa2FicDkxNkhGWi1UaWRSWXYwVTdWRm1NWmF3V080TFRxXzVhcmZTaW9lMUkyT29vd2dVMEJKdzVF?oc=5",
-          "source": "Channel Dive",
-          "published": "2026-12-04T03:06:02Z",
-          "summary": ""
-        },
-        {
-          "title": "Top AI tools for small businesses in India: A practical guide",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPc0l4TlZHTWhMbDNhTjVaZXZ2ek5vNzRZVk00RUhCWXgtV3cxdVNlc1BBR00xWVE0VWlBN3VwV3o0WmlpcjRtSVg5eEFiaXNEaS1ud1VtSWZrUGRUNU1nUkhhQkk1MXhmSWo4c2I4WjhEcEVwNWpuNTA2ZGdrU0NrY1hKZm5zTkpzdzVrbWpMdHFGeDJtelV3NlJFM0ZfWWM1WEZqb3kwSEV1UmVKUV9QdlNPNnhwQ2RFOWZ5U2kyNHdNeFpjTmVnVmdNS2RJZDdEb1Jz0gHYAUFVX3lxTE1WcVZaQjI0XzljTEJORUZjU1F5bHUxZ2wxRFhZUGJkRVFBR1BQbHpUOFkzc3JDTVhFVGJ2R0R2Um5MaUN1TzhBakxFNkltUFNnNnZEeC1QeC11ckZVRUFsSzl0ZGQycEMxWWFZNDIzQkc5eG5SMk1qeS1LLTJORVc1dmdHUDVPVXN2YkpkbUhmczNCeEFvY192NWxOT3lLc1VQVWh2UzM2cEs1US0xR3RpVmVjenVnM1ZIUWREbzN6TFpnQjBFSTROOU50RmRSUUowbXhxRlloWg?oc=5",
-          "source": "The Times of India",
-          "published": "2026-12-02T10:11:00Z",
-          "summary": ""
-        },
-        {
-          "title": "From AI tools to AI habits",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE54SU43Z09iM2QzazlIZHV0dndQX0hMb3RkaWZFSkFJT0dRMDBPSU1FdXhwSEFUWUNGd0N5Sm1pNWdjTEhCQlpxeDBhR0FMMzFEWEt5Tk5HNVRIUm5tei00UGl4LWxnSjRLT21NS3BR?oc=5",
-          "source": "NZ Business Magazine",
-          "published": "2026-12-03T21:16:27Z",
-          "summary": ""
-        },
-        {
-          "title": "3 new AI agents that can help boost SMB productivity",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03cklBTHgtN0ZDaTdHVnlRLV9oT0p2c013Y2hmZHdVV29iUWllN0ZfbHNzMU95M25KdzlmNnlmZjJtdzdEU0E5UkZTLWJyMENQME5kYlEwRjl0dw?oc=5",
-          "source": "ASBN Small Business Network",
-          "published": "2026-12-03T17:00:42Z",
-          "summary": ""
-        },
-        {
-          "title": "ANNA Money Launches 'Hire ANNA' AI Agent Platform to Automate Small Business Admin",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWHd0SzBtb2RDUFdOTkphU1NNUlhfcTZyY24yZ0JXWmpqM1BzZEx5ODg1bGZUblFWUkNqanVFa1RHTjNMb3pzMXh0TjhmU01uc19qNjhUN1FRQWdJcEtnbEhJNmY0bHVrY0o1VWxjQkhIYTA1amdraHlyaVRCdEJUTDRwOVNFblo4ekFZTjlOeGdJdUYxOXhsMnc4NTJhZllsOEVqRm1rX0F2U2VNZEUw?oc=5",
-          "source": "FF News",
-          "published": "2026-12-03T16:28:43Z",
-          "summary": ""
-        },
-        {
-          "title": "Sales and marketing lead small-business AI use",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1DaDZQV3lFb1ZNZktyLUh0M0twQURvbS0tQjg3S3Y2ZUM3S1ZOUXhWZmpGWnVrdWxFZjNWM25GMkNMSVF3SFlHM1paMXBjNHlUSktubjJJaWhyeXFRQXhET0tNel9nYXQ1Sk5wSEo2NGRlVW5PSElrVlZHYl8?oc=5",
-          "source": "TechInformed",
-          "published": "2026-12-03T15:11:26Z",
-          "summary": ""
-        },
-        {
-          "title": "Slack Enhances Collaboration with New AI Tools and Salesforce Integration",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdUpaMGQ2SnhyS0E3eC0tN25ITDF4c01NZEE3M0Y4X1dNeUNmVnlrcDE0bzZOQUxBdWtab2RtaTV0QzhqaDZFbk9KeGh3WHhhbHJZNlVoZkFlT0prS3VFTUxSSkhPUkhBWjl4R3V2bDh0UVpXR1RicDNqUm95TEIwUl9sRVRRWlZHRGNMZFFpLUN3aVFEdlhLenhmY3J0SjQ0aFZR?oc=5",
+          "title": "Salesforce Reports Record Q3 Revenue, Boosts AI Product Adoption",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZzlUZnpZTU16VUZmVEd1V1R6S2l3b3ZSOUZ0eVpjX2tRZDhrblh0d0EzQ1hFSUE1ODNXd0o1TXRBcHNlblQ0ZjVDZkRZWVNnTDZVRXB1cXl6ZlZsa3lhLXBSbUdJaVVDMWxYRHc3aDA3M1N2eWcwSzRDYUtCWkJZQjN2OVJSbWdrclBWcmpLcWIzWXFOc2c?oc=5",
           "source": "Small Business Trends",
-          "published": "2026-12-03T14:39:00Z",
+          "published": "2026-12-05T14:06:00Z",
           "summary": ""
         },
         {
-          "title": "Singapore Businesses Accelerate AI Adoption as SMEs Addre",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMnVoWXVFTFRUY2pLWTBwUnJ3aGFFRWI2VjdFb3p2cVpGWjV1MVdpUkJacnZSRWhNYXljUDdzT0RCc2w2V2RvOWJYMTNmdHZUSzNBZW1wa0VWbFl5SnV0RUcwREhPVHJYOEMwcllKSVZyaU1yNGptTHlfUGYwWEx5OWF3c0djczFWc3RoeVM0NkNqVmtqZXdKR05rNFFiNUNxLXYyVldFVUlYSG8xek83M01uNmlIaTRzRHhKa05FLV9hbXZNOF84?oc=5",
-          "source": "Business News This Week",
-          "published": "2026-12-03T09:48:21Z",
+          "title": "4 practical ways farmers, small businesses can use AI tools",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1xanc1MklHWmFxODlieXNtUWEteXB3RFFpTndFVmxIa0Y1TEJmdlhTdjA4RVpFLXFzbmFOTzZNOVA4d0h2V01KQ0RIcjlLdnfSAZYBQVVfeXFMUEhKQjRhekJuaVA2cmljT2RZYXVLMmIwVXlPMVJ3U1liRFZjdVJUeFZQXzU3TW5pX0dEbnBXRG9OdjdDdG04Qy1tVWVrMkRFWF90cGlHVTd0UzljV3ZQVEgyWUJFTmdXaDh6Q3FrczN6NDhXNGVyYXlOUGdOLW13Ym05ZmFpWEt5ckdJdmtkV0JfNWJhZnRR?oc=5",
+          "source": "Tribune Online",
+          "published": "2026-12-04T15:07:05Z",
+          "summary": ""
+        },
+        {
+          "title": "AI Adopters See Revenue Gains, Higher Costs",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOU84R0VacEU2Q0ItUXB3M0FPemQ4N25pYVQxZ2RfQ0RzUTlXR1hCUkdkMGdqRkU1SHFubDlMMVYyd2RaaVM1d1hZdkdPMnpGbWlCZnV4bmpadkJGU0VIQ2l5d3l2OUNtNVFtNFlRVUh5S0NWX19rQ1BYVVhxc3EwWFhRdw?oc=5",
+          "source": "Wisevoter",
+          "published": "2026-12-04T21:45:00Z",
+          "summary": ""
+        },
+        {
+          "title": "Meta Stocks Rise 2.11% as Barclays Backs $880 Target on AI Revenue",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOX2R3cTVVWFBBN29GLXZGdnRNQmtTMS1HVnpjMmVCelNqLXQ1c1Z6TGRiTXlHMU8xZXNHQWU5Z0tJdXFFN29lUDQ5OUNGRFBlLXJQSnN1MUdMQWhkSzkxSVRoeHdFakY1dzQyclRJRzlrY1otbkpMV01EVk43dFdHOVZXVHgyVW9ERmlzOW1IOXRHRmZybldkV2EzbVhoT0tTY25JYTI3cFdENVR4Y202ZGJwU1B4TFZQYjR6Ukg3ZzhOZw?oc=5",
+          "source": "TradingView",
+          "published": "2026-12-04T19:09:25Z",
+          "summary": ""
+        },
+        {
+          "title": "Extrasphere Introduces Free Tool to Help Small Businesses Answer Client Questions About AI",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdW84NGM5Tk4yNFdHYkFQZWVraFVsNE4yWmtQUEtyVEFkWFpmeVJUaWtRX0NaNGptSWp1WVdEa3haUmxUVHVVZk1GdVNPZ2FyZHR6YTlFTEkxZ1N1TE9YY3NfQkxsOWNVUjlfeHhoNE1waDhscXRWVXpxVjRiVEpXY1BRdDRWUTNoazFXVE9jWnUwOVZVVG9xckFQdDZyMlNpSk5vanpicktEVkRseTUxZ0JCTjNZV0tpZkJRdE8zd3VYYTB1?oc=5",
+          "source": "PRLog",
+          "published": "2026-12-05T10:22:11Z",
+          "summary": ""
+        },
+        {
+          "title": "Northern Ireland’s small businesses offered free AI training and discounts of up to 95% in new support package",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYkk0dFhSMl8zVGdLOGxtMmtEZjdyZEkwN2xxS3ZrV0xEc1J0OW1hWkZjVmVDTGRzYkstdnNGcXRvYmtiYWl3aTJDTHd3SVpyeFN0SmpjNDk4WTFpTS1CS3A1RGFiNjBqcGNVeXJMUlQxRG50dDlDa29zc2MyajYxU0w0MGcwUGhiYlUwblEzWVJOZkFVUVBydHR5UGZQRkxCLWFiZEhlbFl0aGFKTUQ0d2RJdTJBeXJoU241RUZZUQ?oc=5",
+          "source": "Love Ballymena",
+          "published": "2026-12-05T08:37:31Z",
+          "summary": ""
+        },
+        {
+          "title": "Writing Your AI Use Policy: An Easy How-To for Growing Teams",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE51eG5fOUR3dHdhTEdPNFhRYTRIMHNYTlRQU1dUdzhiVUZTbTdlekZoamRXbTRJZEhBazY2NWlwUmQyR1FFRDJ4WkRsODhqWnlXYXpzbEhPTWhfa1dycEpKQTQzNFpseUNUS3FGMWZyWVdVS2FlcncyMndB?oc=5",
+          "source": "Salesforce",
+          "published": "2026-12-04T15:03:23Z",
+          "summary": ""
+        },
+        {
+          "title": "How To Find The Best AI Customer Service Tools",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWWthOWxLaEhwb05YclBwckhEWE13eDBlSlZMMDZ4Wi1RdTl6YlU5eXdLanpXMkQ4V2RVd0ZlcTMxbi1pOHhHM0JVNm9VZ1Y0ZjQ4LVJlbWdYdC1sdDRNYkdYVDM3WjBpckZGZ0UyRzUyTHBoaWd6ZzZTcmRKRjNybmhhQ2NqQQ?oc=5",
+          "source": "Forbes",
+          "published": "2026-12-03T17:56:56Z",
+          "summary": ""
+        },
+        {
+          "title": "Main Street AI Lab 01: Hands-On AI for Small Business Owners",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMzV0OVZ5UTR2WXJzbkNVdll1RDhTaHVvSVRjaTY5RW9kd2xJQmt5aS1CR2p4bnUwOXJNYS1MZlhDak1pR1ZLbUt0SUtmZVJocnlfcThoT2dZNUtNSDRHcUlaVlQ0bW83SGNVOXVaN1lKOTg5U042ZnFkRy1BZlVETHlmT0dycldINXV1cFNkY3ZYMG1wVE5iNjRFVjRESEh3d3k5Zmc4NVlWVUwtSlpFRzUtaTNfa3JyQlNIYm9tcGJBbTVueW5IRi14VQ?oc=5",
+          "source": "Superpower Daily",
+          "published": "2026-12-05T04:22:26Z",
+          "summary": ""
+        },
+        {
+          "title": "JB Soft System Launches a Modern CRM, Cloud & AI Website for US-Based PromiseIQ",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1NZUJMaDZZbWhCbU9TekFXU29iYXlLZDM2TFN4YW96S3VkT3ZfYld3cUZCeWNJRkpuZ2pJalZuR2VGS3c0WVRsWVpCS1U1Xy03SXBRU3JwbGRUYnVGbU56YkZiR0ZHUQ?oc=5",
+          "source": "LiveChennai",
+          "published": "2026-12-05T06:03:50Z",
           "summary": ""
         }
       ]
@@ -164,18 +164,25 @@ window.NEWS_DATA = {
       "more_url": "https://news.google.com/search?q=%22small%20law%20firm%22%20OR%20%22solo%20practitioner%22%20when%3A7d",
       "items": [
         {
+          "title": "Elite Litigation Boutique Blows Past Biglaw With Bonuses Up To $260K",
+          "url": "https://abovethelaw.com/2026/12/elite-litigation-boutique-blows-past-biglaw-with-bonuses-up-to-260k/",
+          "source": "abovethelaw.com",
+          "published": "2026-12-04T16:30:16Z",
+          "summary": "The most senior associates are getting $105K more than the market's year-end and special bonuses combined. The post Elite Litigation Boutique Blows Past Biglaw With Bonuses Up To $260K appeared first on Above the Law ."
+        },
+        {
+          "title": "Trial Boutique Goes All In On Milbank Raises And Cravath Bonuses",
+          "url": "https://abovethelaw.com/2026/12/trial-boutique-goes-all-in-on-milbank-raises-and-cravath-bonuses/",
+          "source": "abovethelaw.com",
+          "published": "2026-12-04T15:43:00Z",
+          "summary": "The Milbank salary match now covers every associate, and both Cravath bonuses are coming in one check. The post Trial Boutique Goes All In On Milbank Raises And Cravath Bonuses appeared first on Above the Law ."
+        },
+        {
           "title": "Amid Disruption, a Blueprint for Building Tomorrow’s Law Firm",
           "url": "https://www.attorneyatwork.com/leveraging-disruption-building-tomorrows-law-firm/",
           "source": "attorneyatwork.com",
           "published": "2026-12-03T16:08:11Z",
           "summary": "Book Review | Rather than defend the status quo, law firm leaders should use this moment to rethink how they prepare their firms for the future. \"Leveraging Disruption: Smart Growth Strategies for Tomorrow's Law Firms,\" offers a blueprint.…"
-        },
-        {
-          "title": "Boutique law firm moves headquarters to Coral Gables penthouse",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWmh2a0UxSFk0RnBEZjZSdnRSdkRXUU9NV0ZMN1hTV0dTeEJKUWFBTDd4a2JOaGhVWTNud1BoSDdWYTJSYjB5VXJ5REJKdVlsZjcwaXdfam9WNjhIeXd5UjJOclJ2eEsxTURsem5RNEtiRDMxeTUxU1otT005cTh4RV8yQWltYlUwbHBzVVNOVTNvVmlCTE9tYVFfRE5sUWlVZmc?oc=5",
-          "source": "The Business Journals",
-          "published": "2026-12-03T19:12:00Z",
-          "summary": ""
         },
         {
           "title": "South Korea Boutique Law Firm Palma Builds Expertise From Food Law to Reconstruction",
@@ -192,6 +199,13 @@ window.NEWS_DATA = {
           "summary": ""
         },
         {
+          "title": "Out of Their Heads, Into Your Law Firm’s Playbook",
+          "url": "https://www.attorneyatwork.com/ai-playbook-for-lawyers/",
+          "source": "attorneyatwork.com",
+          "published": "2026-12-04T10:48:00Z",
+          "summary": "The same written guide that helps your team can help your AI tool. Ben Schorr has six steps to build a \"playbook\" with Copilot or Claude, and it's easier than you might think. The post Out of Their Heads, Into Your Law Firm’s Playbook…"
+        },
+        {
           "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger rollup trend",
           "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORm9GSEtITXRuSmxjeHBWeVg2RHNXdHVOcXFFcDVBRDk5N20ydVdSWGk0LWptZXVybXFSSHNBTlR3VlR1YS1TSVEtcWRxYk1yRm1oaWhxMVIzTGgyekJlV29zR2JOSVNqVVRhejBIYmV6cFpQY1k4WEZDdDN1Z1FUUVZuODZNTGtLMmNrenJsOFlfd3pHbFRCWmFTV0YtUnR3ZE5fVkFzWjZrR1lScDUwYmM2eTVvUTAwVWlkMTRZNjUwbmptRTVOdlZrbDA?oc=5",
           "source": "TechCrunch",
@@ -200,7 +214,7 @@ window.NEWS_DATA = {
         },
         {
           "title": "Meet The Del. Attys In SpaceX, Neuralink Fund Manager Fight",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRE4xcnotWl9JM3BnZjNKWGFKMnVFTVBPZ2VXZXAwdFkwMl9TMHFpQzJuX1RWMzRXZEx3eHYtZGVjTTQwampNWm1oYnhrUDJJTy0zUk43YkI3Vnp2MjZENTJkdVpKVU1LVmgzaC1ZNV9icVNsTHlKS0tYcmtRVmJLUU1wa2ZPblItVF9WUl9xZ1Uxa0RUT09RTXJXSE0yZ9IBXkFVX3lxTE1HVW1xLUcwTmNWRkh0NTQ4X1hPaF92UTFaYVZSMmxxUkZpbjdYYTFYNUY4VC1fRWdSTHVFTDRSdFJhZmtUZWFqNDZyNk83bmVrUVYzOC12V1JBeDY4SlE?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUkZVZVR0ZmQ4c2tqVVNJY04yVGh2Y3M4MF90SWM1Y01PVzJoVDZva1pRdENiQ2J1SS03akFrUGFXUzB0ZmtwNWNBNjNpNFZTSG5YNl9fbnI3X2s2OWZxU0s3Z1pzZl9FMFJORENiRWNMbllTRVBIVkN4SjUydTk2OUpwSmo4dnVobHFBWFRiUF9adzNmbUEyaGNPbGFYaWwtU3dZVXZn0gFeQVVfeXFMTUdVbXEtRzBOY1ZGSHQ1NDhfWE9oX3ZRMVphVlIybHFSRmluN1hhMVg1RjhULV9FZ1JMdUVMNFJ0UmFma1RlYWo0NnI2TzduZWtRVjM4LXZXUkF4NjhKUQ?oc=5",
           "source": "Law360",
           "published": "2026-12-03T18:10:18Z",
           "summary": ""
@@ -218,20 +232,6 @@ window.NEWS_DATA = {
           "source": "Tampa Free Press",
           "published": "2026-12-02T19:36:41Z",
           "summary": ""
-        },
-        {
-          "title": "Conn. Appeals Court Unmoved By Atty's AI Apology",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNX0lRenlZMkdjRnB3eVdfSnpVMDFrN3l2OUlEbE9qMlVTeGVLQnk0M01TTkIxRUZLTU14R3hGWGQ3Nm5YclloNThGZjFxRjBuaTR5TldpeUNpVGRVd3VTWGVLY1dQbFdod0xJc2dxaGhtNzNMdlRjOEdGM0VDb0dUOG5RU184WFZ3dzlBOV91aC02SE9WUjFOczhrZG14TWhwWWtqZWJzUFZvclJ2QkZpUkFDcWlIdzDSAXJBVV95cUxQdFdRZl9aZUVvUEp1MmdyaXRqeDE5QkVLekJwTHhwYTVRRHZmYUJ5dFBaWTllOElTNllCZGNxMkRPb3B0Y1J5ckZ1cmppdFQ1RTZ4WFZwQTlTUmJDLVo2VU54Q2VzRlNYUWE3Uk1ncE82U3c?oc=5",
-          "source": "Law360",
-          "published": "2026-12-01T21:48:10Z",
-          "summary": ""
-        },
-        {
-          "title": "Attorney at Work’s Ultimate Guide to Lawyer Gifts",
-          "url": "https://www.attorneyatwork.com/attorney-at-work-ultimate-guide-to-lawyer-gifts/",
-          "source": "attorneyatwork.com",
-          "published": "2026-12-01T04:00:00Z",
-          "summary": "When it comes to lawyer gifts, Attorney at Work has you covered. The post Attorney at Work’s Ultimate Guide to Lawyer Gifts appeared first on Articles, Tips and Tech for Law Firms and Lawyers ."
         }
       ]
     },
@@ -242,10 +242,45 @@ window.NEWS_DATA = {
       "more_url": "https://news.google.com/search?q=AI%20%22small%20law%20firm%22%20OR%20%22legal%20AI%22%20when%3A7d",
       "items": [
         {
+          "title": "Experts seek adoption of technology in Nigeria’s legal practice",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNkFodnBDUWE1Nk9hZHRTRm1ENHRFaW1jWVNWaEIzZG5hanFBVWFtQWpRcjY4Ti1jVGxnNzdLZlBDMDdNdE9SbHdNMmE0THZjNTFWbkU3bDE2WFl0QjVzaVpFWnZ5VGx0SnRLcTdkbTM1bWJOSHBpeUxfdEVhLWpUcEp1VEN3emh6QnhHZmNJLVpKSERVd0tNWlV2N04tWHZB?oc=5",
+          "source": "The Guardian Nigeria News",
+          "published": "2026-12-03T19:03:39Z",
+          "summary": ""
+        },
+        {
           "title": "Controlled AI for New York’s Solo and Small Law Firms",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcE8tdWR5VDNlbkpWbC13ZzVqSU9PQVdDS210cjRIVTlxeHJXeno4R1hDX0Q3OWYyNDZYT1NZVkNNLVEyUnRjeEtjLVNadWliMy02OTk1NjZaWnc0SkFRWUVfQkdyS3p2Z2s1bVlNT3cyWkxLd3hiMG9RUHBZTjJlUVpSLWZfWkFqMGVhXzBubzNUS3BNVkVyR3ZILVQ2bTJZMmhIZHJn?oc=5",
           "source": "Law.com",
           "published": "2026-12-02T23:21:37Z",
+          "summary": ""
+        },
+        {
+          "title": "Thomson 1.1 LLM, Simpson Does AI, Netdocuments +",
+          "url": "https://www.artificiallawyer.com/2026/12/04/thomson-1-1-llm-simpson-does-ai-netdocuments/",
+          "source": "artificiallawyer.com",
+          "published": "2026-12-04T08:50:35Z",
+          "summary": "We start this week’s Wrap with news that Thomson Reuters has rolled out a faster and improved version of its own LLM – Thomson 1.1, ..."
+        },
+        {
+          "title": "Legal Tech Roundup: Purpose Legal, BriefCatch, Cellebrite",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUXZqMVlqUzkyWmNYUU5RaDhMSkZUMldiWGlJZ3c5elZaX28ySmFMcHZjNVB3UG9ObTRQdTZxOUVMZHVsZC1jMlI1aUhzQWVGX2IxUjNQOTREZ3dSUlpHR25XdGM0WmZPdzZ6N3p3Tk1nanByaUdHcElBMS01OGEtOGR6d3dtSW1HSEQ4QzhmZTdKNTFSeFVCSEVwNEFRek1fSU04Y1pyY0VJaHRrd3BpbdIBXkFVX3lxTE54YXF5MHhYUjNOWXF3N3duZ05Ud2ZSdlpUYkp4LW9uQWZpUTFnY25TVklFWlJHcHV2b0FrQWJBSnhDLVA0Z1VUeHV0MWViaVN2V1FsTzgzVDN0ZmNzT2c?oc=5",
+          "source": "Law360",
+          "published": "2026-12-04T21:56:21Z",
+          "summary": ""
+        },
+        {
+          "title": "5 Questions Legal Leaders Should Be Asking About AI",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMjJlWko0VFVEUjhtb2VMNXZVd2xFR3c4cEVxUExyU05OV24wbXFtaHdsRXRZTDJ3MWhYdXRFR3hhYmxwbEw0YTdxZ2NPQmVMczM5YWJ4amY0Z0NvZC02eGZwaThjR0tUc3RISVVGNHpfVWNsTTlkTlRwOVF0dmFjMGNtdmlPTWJaV3BLN0JJbmthUklQdHVzMjNBbkw2ZjIxMGFSN29tcUszMU81ZFBnRVQ3TnHSAV5BVV95cUxQRTJqcHZBQ25xQnV0WmxOcHhINGVRUmpfcFhONklBQW9sVUxTQnJXWWo3eWdQVXpkbTh0RjRfdC1IOHU2NUNVeVFzVkhpaEg0LXBGYV9HNmFrdDBVRFpB?oc=5",
+          "source": "Law360",
+          "published": "2026-12-04T20:55:53Z",
+          "summary": ""
+        },
+        {
+          "title": "Startup Corner: CaseClock targets the administrative headache of legal billing",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPN2xOeE44NzVyWTk1N3VUdC1pQXNmLUo5Z3Nra2F5VVY4eTVGS0NZQ3M5S3hVaHpaenEzQlhxRUI3Z05adFVNb1ZGQmhKbWRzbEF4d0VzYnJLWHpUa1h1SmdwVUZrQV9CYUhHaXlkeXNlY2xNRTQ4UWRFUEE2b0pfcHRJTk5pU1M2X29YUmxYa1N2UEtHTlYtTVV1c2VKNEtuU3pYcXk0Znh4QQ?oc=5",
+          "source": "Legal IT Insider",
+          "published": "2026-12-04T13:19:26Z",
           "summary": ""
         },
         {
@@ -275,41 +310,6 @@ window.NEWS_DATA = {
           "source": "artificiallawyer.com",
           "published": "2026-12-03T10:00:11Z",
           "summary": "On December 17, Netdocuments, in association with Artificial Lawyer, will be holding a special knowledge management webinar all about ‘Tackling the Taxonomy Challenge’. In this ..."
-        },
-        {
-          "title": "NewMods Move Centre Stage As Manifest Buys Law Firm",
-          "url": "https://www.artificiallawyer.com/2026/12/03/newmods-move-centre-stage-as-manifest-buys-law-firm/",
-          "source": "artificiallawyer.com",
-          "published": "2026-12-03T08:43:07Z",
-          "summary": "The new model firms have proliferated this year. Now, Manifest, an AI native handling immigration, has in a pioneering move bought another – traditional – ..."
-        },
-        {
-          "title": "The Agreement Layer Is Where Agents Earn Trust",
-          "url": "https://www.artificiallawyer.com/2026/12/03/the-agreement-layer-is-where-agents-earn-trust/",
-          "source": "artificiallawyer.com",
-          "published": "2026-12-03T07:40:45Z",
-          "summary": "By Ken Priore, Deputy GC, Docusign. Trust in agreement work behaves like infrastructure. It gets built slowly, through repeated use without failure, and nobody notices ..."
-        },
-        {
-          "title": "Young Lawyers, Stop Trying To Look Like Lawyers",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdzFmMDZ6Z3JYUmJqdFlxV21mY1lfNU0yMWt0SkdKeWwwb052Vzc3OTd5TVdlU3JfU3hfeE05MDY4aGNkcU1XM1JKajJORWVqaDdlN0diZWpXdE4zQVc0a0phOUFpX0hlR3k5V3BjMHFsTTlPbUhYSnJaUnozZXpLdWhXUXZhZw?oc=5",
-          "source": "Above the Law",
-          "published": "2026-12-03T22:32:00Z",
-          "summary": ""
-        },
-        {
-          "title": "Publius Legal lands $100K from Ben Franklin to scale legal-tech for small firms",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPY1JlbVlwa182VUtfcjlkNngxUTUxWVNnajZZdW1YVEIxN1Rkbmk5dWxnLVhDSmtTWlhPVVJTa0ZWMmdITUlRNlBpWmt6dTVOQTJaRDA4QXBTdEZXYXdqcnZObEV1Vld3Z0NfVC1sdnhoWmdMRHRlS1dnR1EzX2VWR3FadW5ra0xHZFBjeDNaVVJUc2R5NjlzdjFjb1d4ZlBaWWdDQV9yejJjeHNaQWpFY2Fn?oc=5",
-          "source": "Dealroom",
-          "published": "2026-12-01T18:57:43Z",
-          "summary": ""
-        },
-        {
-          "title": "Firms And Legal AI Vendors Haggling Over Token Pricing",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQmJHQk1CTm9neTZhaWd6U0pVcWtlSWsyalE5R2U0V051X0V5WnQwRTV0U3h4OW94Sjltd1N2aUtCS0V6Z1NWS1JXeWlpTHh6b0wxTVI4T1JRTG5WT3ZVLWV1SDNodUR4aFdPM0VINmU4b1oxZ1VwVks5TU92Q2xHd0ZDV1dwdmZlMUkwY19yNWxVMzI2NVJvclk4Z09mYkh0eWVhUy1jMloxNDUz0gFeQVVfeXFMTzZPU0pPOHUwdjBRWl9xTkxSZ3BlUDJxX2FZQktUclBIbGJpUDdaQlhfc1lpd2wxQ0VlR0YxSjc4Y1NxNHlQT2VvSE9vOTBCbUc3d3NDdHVia1BBTEtqZw?oc=5",
-          "source": "Law360",
-          "published": "2026-12-03T21:54:31Z",
-          "summary": ""
         }
       ]
     },
