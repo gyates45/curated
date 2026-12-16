@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T23:14:18.313125Z",
+  "generated_at": "2026-12-16T01:29:06.300147Z",
   "categories": [
     {
       "id": "top_ai",
@@ -8,73 +8,73 @@
       "more_url": "https://news.google.com/search?q=artificial%20intelligence%20when%3A1d",
       "items": [
         {
-          "title": "Gemini AI is getting a Muse-like agentic makeover",
-          "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+          "title": "A Hack At $20 Billion AI Startup Mercor Hit Both OpenAI And Google",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPd1Y5YmNrMTMxOUgzcmlyZ0FDSXpmU1V5VGxvak9YbHNua1J0UHh2djhSdXJPbHdiaC1FdnZ1M183d01qanhZem9nY1B4T3YzOEVhRnFCd2NuUmIzSm9wanhodTJZMFVOVUVPUzRWa2RVdTNaSEdZeGFnbDJNeVY4d0Jpckkxdw?oc=5",
+          "source": "Forbes",
+          "published": "2026-12-15T23:00:34Z",
+          "summary": ""
+        },
+        {
+          "title": "Anthropic, OpenAI, and Meta reveal Russian recruiting operation",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTTdGYldWQTVidDZ1X05UeWJ2SkdkSHhGbTNqbWtQU3p6eWUtY0IxeGpsdGFFcmdEWkk2U29TZVVNdk9oa3VYYlVhZ0lRdC1RdkNMR0laME1DaUJuajRYclVBU1d3YmdMeHRNUWg1TWZkR3JuQ3lXVkFFTW9URTY4SWU4X28tZkdHZHNMLV8tYkRqeDl5aHNVZE1QQkZ5cGs5bEh6ZkJhMA?oc=5",
+          "source": "Semafor",
+          "published": "2026-12-15T22:14:00Z",
+          "summary": ""
+        },
+        {
+          "title": "Muse AI now has a Windows app",
+          "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
           "source": "The Verge",
-          "published": "2026-12-14T17:00:00Z",
-          "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark…"
+          "published": "2026-12-15T18:46:25Z",
+          "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes…"
         },
         {
-          "title": "Google launches consumer Gemini agent to take on Meta's Muse and OpenAI",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1zd1VNeHYxMXlTczNCVEVYQUg2VEVsbFc2WlBMM1ozb2FfUmgxNVN4aXhXWjJqaDlhUFlheXF6Qm9hYjJTNkNtU2J6eUFYWVBJeWRKU0JHUnlzX0ptd0UwY3Y4ekM1ZlItandpOTA3Y1kzMTBTWmc?oc=5",
-          "source": "Quartz",
-          "published": "2026-12-14T18:01:33Z",
+          "title": "Google’s answer to Meta Muse and OpenAI Dots is here – and it’s free",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQM1VSQVFhb3hZVkJ4ZjRQWmY0T1BEOGhWeHBwaXBQc0lKdm1IQzQxb0dMVWVZVzVabVJDQTdyNi1pTkY3QkkwVGV4d29RR3Nzd0ZwTS1KTTBOWnh0LUxwd2NLVkgyOWF4OGl0R290R1NmSElKX096UmV6TS1LYkZPWXdMZVFnU3o2VDg5QnpJNUtJQQ?oc=5",
+          "source": "ZDNET",
+          "published": "2026-12-15T21:23:38Z",
           "summary": ""
         },
         {
-          "title": "OpenAI could price near Anthropic's valuation, says Neostellar's Willy Lee",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaUtpYWthdmdaNTVoX3hDY2xlcmhJcjZ4dkJ2dFM5WnVSSFNFWDBYOFJIWHR4SjJ2MmVaLThSeDlTVTNPd1plUWFxVlNXNmVlOGlNcDIyblR4YWktYll5Z1ZQQTBjTWdaNmhMZjF2WGJjblJrNkNzbXd3VFpQMmtpTGhrY2E0SV95VUI3aWJvM0w3OEQwZ2J5UDdSRklGNlRkLUxtUHVhZ3h5aGJpdXFwMTZPdEo?oc=5",
-          "source": "CNBC",
-          "published": "2026-12-14T22:12:25Z",
+          "title": "Google launches Gemini AI agent to compete with Meta, OpenAI",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNS2JoYm1kZ05STVNWa1htOURTZFo3SGU4T0VuWU1XTjctRFJPV1FieEN1UUt2ZWY4RkttZnZhMEVtWmZvN0lmaTU3dFdkeGt5dFBxVncxNTRsUTc3U0JVdTE5bGJMcmV2cGE3OWhxYW1ZV21jbUI1MDBfcUVvb2FmdHkyZUtHUHlVMVY5T0J4LXMwa2dOLTVCaGdqTm1vS0k?oc=5",
+          "source": "The Seattle Times",
+          "published": "2026-12-15T21:20:34Z",
           "summary": ""
         },
         {
-          "title": "OpenAI releases 'Skydive,' an AI model you can control by talking to it",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQlpIdUd3NGxMVkdqcVcwOEhHV3p1a2gzWlR4X3FpZF8zNFRQcXptYnNlZWZNY2k5czJ5ZG95amJqNnlPeTFscWxGQW91bjFEM1RzMmhFMnRCQWxoblU2V2xrWTlDd1pQZWpNR3RubzhFa0xJVU5ZZ2h6VHMxNWo0enA0WDc0eVo1QXlJcWM1dGsxTmdkT2RBaVloRmIzOTE0YkNINFNFbGpjTW5HTThwRXhRV3dKZw?oc=5",
-          "source": "Yahoo Finance",
-          "published": "2026-12-14T22:05:40Z",
+          "title": "OpenAI, Anthropic, Meta say they disrupted deceptive Russian recruitment operation",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxONzQ0RW9hLXJfN3N5b0VfUjFHaU9nZWVTTkNEMGRRR3lyQy1nUHYzeVhfZTJsYlc1Z2FVY3Z4TEc0cDByQVk4ckJrdTcwcy0wTWVGRjRpX1BFa1FlTlB6TnFidURHelBEam5XMDdXZmpOSkZEWDMwMFo3d2dBdzFVVXNHUHJlQktvRl9sRllIVnhxSnM5Zlc1TXJVYWlkcVoxRGxWOHpmRlo5NnZRcGFOaVpTRkJSbzJrRG1XV1dTS1Z1dk1EbE5pZDJLcFFRcjY4X2gxeXRqMWhsSkhnNnpubUlJdHgwOG91Y183cTJnNkFrQXk1T1VVQ2FqX0hkZEJRWmtPa1NQMDlwTnhjY3c?oc=5",
+          "source": "Central Oregon Daily",
+          "published": "2026-12-15T21:03:29Z",
           "summary": ""
         },
         {
-          "title": "OpenAI’s Skydive AI model can see your screen, listen to your commands, and operate desktop software in real time",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14WGdrZmlzdFVsQVAzMXZldGwyek1QekJGMmRzYTFFaklzTGg1RmpOWFdmRFdWSnZKSTFoUlduQWx4OW9FbE4tWTgzcFJjM2lSU1MwOXNRT1huemdhU2hJOXcxc2Ztcm9VRFg2YVh4SmJnOWJxQnVZ?oc=5",
-          "source": "Fast Company",
-          "published": "2026-12-14T21:36:38Z",
+          "title": "OpenAI, Anthropic, Meta say Russian network used AI to recruit foreigners to fight in Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWkZJdjFOM09XZC1sYWpNMk96UlQ0dFFaLVU1VTE1eXNVeENaWnRKOERYVTM2SmdBMzYzOEtNUlA5dUxHQ1NSb3lFZWxBX1l1VTdiTGstTUpRMVAzZlloeDgyWmJ2YTNxMGpod2xwTXN4NGRKR0FfT2JEZmh5YWRXOHAwUXRqZzNkZHNwb011SWk3M1pNSDN6Q1JKSUJFQnFDbzhSOXMySFFDazZMVU92QzlKR1NTSFRSY3lMN2EzanA0dW5h?oc=5",
+          "source": "Anadolu Ajansı",
+          "published": "2026-12-15T18:30:08Z",
           "summary": ""
         },
         {
-          "title": "Oracle, Nvidia, Anthropic, Bristol Myers, Boeing, Meta, DJT, and More Stocks That Explain Today’s Market",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MZUlXa05lZnFkc3lucEwxemc1SXljR255LWtPa0NEUXMtaURHZVhadkJVaHZnbWJrNlVEWVo0MHBQVnl4WHlmXzg3aVFpcmZMVERaWF9VcFNiOWZWdUVjXzJyUHI?oc=5",
-          "source": "Barron's",
-          "published": "2026-12-14T21:36:00Z",
+          "title": "California bill could put auditors inside OpenAI, Anthropic and add a kill switch",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRUNCWWJoLWJtaXpPX0pIcXgydkdacldTdTJZT0NaNm9zVkRlcF82UFhYdFY5Zlc5WC1pNU9sV2xIZ0Jldk8xajFIMzNGQmVzbkhUZ0VnNFdwSlNpdndmM0pyc2c3NGF2c1VWTzBnbmFQVXltNzJhMHBUOS1ld1dqR1RydVJFSzN0eVl6VlFVVVNZdHpjUzhUMW9rUlZheXp4cHM0SC1USzNBWXRoQU1iZkVJTVpxMXdwTHpLZGpxSExsTkJIbk9aQ0ZqaDJZQXE5TkE?oc=5",
+          "source": "Compliance Week",
+          "published": "2026-12-16T00:20:22Z",
           "summary": ""
         },
         {
-          "title": "Microsoft president calls for AI regulation from Congress",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZWRHRHgzOHp1c2pRYnlVSjVfM1N5Yl9tTW1acXVjcmNjOTV3dEJrY0NzWTNyM3VhSlp6NHRIRUVEZV9UYXBKYno4VnFBdkllT0NHYThqaTg0S3ludG9RQUtDUlBlQzRfamlNSGtiWElhTkJDMXlUajFUZVg1NWJWMVpBV0hBZjB6a1ZwRkZhYlNaQzRpSkpzeFloZDdFRzNpYTJjdlBRX2hhMW8?oc=5",
-          "source": "NBC News",
-          "published": "2026-12-14T23:06:03Z",
+          "title": "Anthropic Says Its Internal Platform Ran 43,000 Agents Concurrently in October: how 9 outlets framed it",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQV0h1VUlXUmVJVC1nbFpCVk9OV2ZaVDdvZHJxQ1c4NlpQWjJtLXFqSzJ3UEZJdU5GVnRsa1NMZzdrLU12QWlveUFoSm81R2JocTk0QTNFSmdYN3RxR2lrLS0tQjFreDFmQ2M1a0FIZlVQcXYxUzFSZlR4WVBCbzBjdjBkd0JDbExKNEUzTTNhU3FUVFU2ckFaSmhGZzRYSWRYUlg4dXJEWHZRTUFJZE5fVlJsOV9ybFVjWDZReUoycGU0ZVFVclJ5UnZTamtMcGhLcjNOZlpRalV5dENCV1htYlNNT01kUQ?oc=5",
+          "source": "NewsCord",
+          "published": "2026-12-15T23:20:58Z",
           "summary": ""
         },
         {
-          "title": "Morgan Stanley Sees Anthropic Stock Up 44% Despite an Expected $20 Billion Loss in 2027",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVzJKYlM5THhsXzBGSEJkdDA2S0ZuZl9kLUpwWDNyNW00cWNGeEZBbTl6YVJLakxyMURjWlZMM0tCbHJLdU9KdE14ZlNsQ0VLSndoUnVqQ3duNEVOcHhiSFlOdGNJOUl0WHNXa2gtcnZQa2ZsUlE3WjRfZDJhREUwakV3RnNQeUg4QmtQX3NVekFZblN0YUkzUjdGNVRvbzNDaUE?oc=5",
-          "source": "Yahoo Finance",
-          "published": "2026-12-14T21:00:00Z",
-          "summary": ""
-        },
-        {
-          "title": "The Anthropic effect: Just months after raising $3 billion, Menlo Ventures is launching a new $2 billion fund",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ2stVWx5c05uMWctYkNob2N2Y2JHeUlaVWtWUHB6dmdocW9Ddk5EQ2twMHZGRDNsOTRYZURpNnV0VV9TMUNMbUJmaEpTcl9jS3lWSl9CYnVEZGFiTWkzeG11VE9DWGxnWEIyUW1HTFVSdlA2ZWtGX05PTXpFQVowRW12dXQzMkRnMEFaMnM1Ym9VSnpubHo3bzF0aUhzQkhFdEd2ZHF3?oc=5",
-          "source": "Business Insider",
-          "published": "2026-12-14T20:52:00Z",
-          "summary": ""
-        },
-        {
-          "title": "Gemini Agent — Google Launches Free AI Assistant to Challenge Apple and OpenAI",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5vMXJNM2ZKR0p4YzlZNTVJdmxIR1FHZFowQ0FGZVdBRXE0ZmRlRDdJakZKWWo0WHUwWWVZeHdjWFlfZ3IxZmc2VzlOTlFIQU8tN2NkNGtqdkQ0eEpsT1I4dnVXYkJoXzJWYlFMeWhidDdYWkJaWk9sWlFiRGtBUQ?oc=5",
-          "source": "The Korea Daily",
-          "published": "2026-12-14T20:11:49Z",
+          "title": "Goodfire bags $200M in funding to help frontier labs understand their AI model’s behavior",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYkRhU2x4QVFEWlVQdmhTd1hhZW1PQjBNcGZVWENsaTg0eWtIUHQ3Y0FXRzItdjBFODdLbE5FQVI4bzRwYTcwSHlTSC1zTElxUFZVNkgtR2pGSG10YmlWYnlRX2VBWTVocjg0eUNueVdUdl84TUFLdENfX2pjZ2g0aDg0MlVWWDEtQ0dIbU9ab2hLOWdfb2hXZXFQOXZUQkNOQWxINTNfaWZ0MEVTTFlGQ21VWEdkNVUyUVhFWldWSFpqQQ?oc=5",
+          "source": "SiliconANGLE",
+          "published": "2026-12-16T00:43:00Z",
           "summary": ""
         }
       ]
@@ -86,73 +86,73 @@
       "more_url": "https://news.google.com/search?q=AI%20%22small%20business%22%20when%3A7d",
       "items": [
         {
-          "title": "AI Engineering Teams for Small Businesses: How to Build, Adopt and Scale AI Without Enterprise-Sized Budgets",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSkEyYWNVX25taWVGUWNwQzBCdzJYdEpVSVVwaTNtTFdoRU41Nk1FcUFhMW52M1B5QWdPYWw5TTlhenpHQTNPdnBIbkN4ZmFJUHhfUVBsRUpSem90b3ZEQUlwOXoxc1llWHVwWjFXaWhEa1hXXzdjUTRTWDlieUxobXNEMzdIOVVvVWg4LWR5eU02TVdDYU9OZ2JaLXBraUxfbHNvVFNFQklud3A2QWtVUXFjSm9pNUFkZjNaT3FQMk54YTZXeTRVNzBkOHZTRlhCX2Z6YUxxRm5JaWNVS2c?oc=5",
-          "source": "Security Boulevard",
-          "published": "2026-12-14T10:19:45Z",
+          "title": "How SMEs can make AI work harder for their business",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObWdyZnRUN0VUcS1abzNHRVpoYjJOZjVZVk9aUVc0MjY3NGY2d1BxNmtwemJBRWUyalhLVVdKVnFOeTRMUWNOb29VSm91LV94bW1BZnRMMWZvOWV6M0tKdWlhWkVDRDdWWUo1bWgwTHVvOHJZVU16dXEtTXNRdWp5LUtkaDVvdVdwYkNabzBRekU?oc=5",
+          "source": "NZ Business Magazine",
+          "published": "2026-12-16T00:42:14Z",
           "summary": ""
         },
         {
-          "title": "AI Business Workflow Lab: Build Your Daily AI System",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNajlIY0ktTVFQRkM1dHhseHNPc3d2WjVZdmtmaGdudFdVTWFIQ1pSd2FQeFpoN29lVWxZOVlyVmZ0S0N1b3J0QXN2bER1OG9FRHdtdnJUcWpxRzZkRG56LUxvd3BCMkd0dm91TGMzeVplR3ZIbHVjRE53UzFGUTFHcmItamllMDE4WDBteE9YV196YnJ2UVFHX29BTDdfdEpaMzlJeHVLaVp6R2xwYmtDbGh4NDBiMVdKN3hwWGMwTzU?oc=5",
-          "source": "Superpower Daily",
-          "published": "2026-12-14T20:30:04Z",
+          "title": "How ElevatorAI Works as an AI Virtual Assistant for Small Business Owners",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZVEzQUdIcDFsMG9uNUZObXdyUDBpR0JCME1qREFhVjZqRzVPcXlURVJYMmt3eHdwbi1VTllyWGJKMkdRYUpCVkFOWEwwX0ZFNzlVS2NIWEwzVXhDZzR0T1R3SGZEa0RtWWg3UEN5WUtVRHBPWnRMcDRuazJBLWdmb1I4WEc5RnpmRWRoX0Jlb1d0bUpLR0w4SE0tYzFNdw?oc=5",
+          "source": "The Ritz Herald",
+          "published": "2026-12-15T18:28:39Z",
           "summary": ""
         },
         {
-          "title": "AI Video For Small Business: A Practical Guide For Australian Owners",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeDdaUko3cm1oMkZjQ3BpSW5aQWhlZWQwbVY0Q2s3VUw0QjYzUlluMXdRQ1pLdkU4bkVxcmZocDVpWmlNRFZZbjVaSkp1aHhTTXNGVHByNnphTHg3cVhBN3JwamtieEMtdElVNEM2cEwxVk9ONm1kTVZnU1Z2dHY4bFBUbDYyM05pNzkwZkZKSHR4aGQwSmJ3?oc=5",
-          "source": "SMBtech",
-          "published": "2026-12-14T00:30:43Z",
+          "title": "Guide to AI CRMs for Small Businesses",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1SNTRpejlPNGI3aWRwMWRFeEV3OXVlNWxMQ0tneUFFMzB4d3lsNjhfcmJBaWhZMWZsY094YlJOYXF1ZnNDTDdiMTg0SUR0NUQzc05pX0ZWdHJxcjhCeUc3bVF6Yml6bzA?oc=5",
+          "source": "Salesforce",
+          "published": "2026-12-15T18:21:21Z",
           "summary": ""
         },
         {
-          "title": "‘Limit the blast radius’: How SMBs can protect themselves from AI cyber threats",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYzdPQU9qaWJTUk9rMGdLamdmLV9XS3ZuMExvSWhSWWpDeWZYaHVhb3ZGc2p3US1oRGR2UDJpeC1CQWdmWEJPZkRLbnE3al9RbmFlZWJ4aWJmNXpzbHlZTzM3RmtBNXRlR3hsZ3NDN25hRGlmb01UT1VrRmZhdW5JUUVLWWp0UG5TU1hGM25TeFpDVEh2M2JRSlJTMHpvaXh3ZVZFd2pIel8tcjJEQm1kZGJ5Tmd2eWQ1RHpNdFBfeERzMnRPRWpScA?oc=5",
-          "source": "Accountants Daily",
-          "published": "2026-12-14T19:28:02Z",
+          "title": "Arrow Electronics Partners With Google Cloud to Expand AI Tools for Small Businesses",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNXVYOWlJaUZvUjV1eUVOS3RkWi1RSzFWLS1oM19mX01KWUtMcTZVMjBPLVBOeEZOZXNfSlQ0SzVSR1dGLUZwcXBJNTZkcVFfa29nekVsbFhISGdsakZFN2FjME5QYmxlYnNHdVRib2pUM3dpQWNRa3RXU3YzOHpSaU9nbTdrcjN4NmdXb3UzVHFZZzMzVTNiRkZPZmJtakQ5ckJkTDlnV2NSU1NUbUM5UmdMLVY5V3VDS1JfU21Pd3hydF9ERGo4SHBtM1ZZZlRpcFVz?oc=5",
+          "source": "marketscreener.com",
+          "published": "2026-12-15T15:48:25Z",
           "summary": ""
         },
         {
-          "title": "Small Businesses Need a Practical Way Into AI | Opinion",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHaVd5bHJuSlh5dHNmWGZiZV9BT3FXNl9wSXhaRVZ3M211R2F5Nk8taklBU1F3TDY1T0RhS2I2eE5nZk52WFEyYmN3RFZ6eUI2VzlNR01SVnJDeEc3Y21QOWNUSy14T1ZVRDd0OHhjZi1fQQ?oc=5",
-          "source": "Newsweek",
-          "published": "2026-12-14T15:14:00Z",
+          "title": "Ingram Micro, Google Cloud Expand Partnership for SMB AI Adoption",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBneUNRVEx0TF8zcW1pQ0VadFVXQi15OENxM0UtbDVGT3ZIaU0yM3NQVC1wcHQzVWVUNHJpemp1anBjbEU2aHNxYU9UVkNOOVgwOHZBUW9lcUU?oc=5",
+          "source": "www.tokenpost.com",
+          "published": "2026-12-15T14:54:13Z",
           "summary": ""
         },
         {
-          "title": "RETRANSMISSION: Marquis Who's Who Honors Steve Munkeby, DM, for Leadership in Publishing and Practical AI Education",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOMFVrNVpGSFhuWldUclJlLVNCVnBpaE9JYTl3MHp0SXlaMExmZDU5dlNKVGFWaXhsdV9xcUtfaXRnWnRNQnR3YjdHSkZKSkVwQkFsS1FYTUE1dklMRnF6NUh4TkQzT2Fqdlp0OElmTlFSWlJTaUlLR1ZzMnBiTlY0U0E3YU1Mc3ZnZWhHZ1VDNi1wNFZjdUpONzRfZXRFYTVWUVltd2hodVpGZjlXajk4V0poZzVwSVJjYklzVkpteWVXM3dsd2k5NlhTaTVpYjNYSlVQa2JxamJUSm1jMENnMTZZaDQ2UkdjTmJkalh1M295V09X?oc=5",
-          "source": "Business Insider",
-          "published": "2026-12-14T14:25:00Z",
+          "title": "Ingram Micro expands partnership with Google Cloud to increase SMB AI adoption",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaG9KWkFhRXk0VUdlemtnNHlEU3JVek5nTnQta3U5b3c0S1VEd1VHYnFOaEdqV2tybjE5cXB1aDlPZkprdmNuY0xjTXdMVXFPU3QyaFlNbndfTGkxbnI0RjB5S1d3ODVjLUw4ZVhPSDZ5X2MwRkNwRG8xdng0S2FKRkFRZS11SERpNzZEUnVuTWRkUGhXTU9SeTZ6d183RHRqV2Vib2x4VThINXY2ZE0xeG1uYUVsS1QtZDJHUk1Cb1lOWFI1MkpHWmwyN085aXVFUUtISE1WVGk?oc=5",
+          "source": "TradingView",
+          "published": "2026-12-15T14:48:00Z",
           "summary": ""
         },
         {
-          "title": "RETRANSMISSION: Marquis Who's Who Interviews and Honors Matthew Yotko for Leadership in Automation Engineering, AI Governance and Technical Operations",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPMEdmU0ZkcEI5M09nVFF6ejRKdlBxQjAyQVZEMHpFWlVFVDJXY3NoQmQydWN0c2RWb0g0bllZM081TTBvaFlwMndBSmxUbHF2WmtDNHJZWEdHRDFUQUVoNW0yNTlBWG5feUZEazJsbHkzaDVMUzVmN0lKWVNtTkU4X2tFSFM3a3hiNGZkRWRuR2pYeEtWWGdaYlRRSm91MUhnMG1QYW1yU1IzdzJjUk85YzZtdkMyZThCUkFDZGhnNncyRFdVOEItMENnXzFaQWVVMlh0ZnlrazJoT3Jzd3JLRWJ3MlhVRmdZWE41Sm40Y1gwbzFi?oc=5",
-          "source": "Business Insider",
-          "published": "2026-12-14T14:25:00Z",
+          "title": "Report: Small businesses adopt AI, fear stubborn inflation",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTnI3eFRPN2M1U01seVh0U2d4ekhaT3NJY054RlZqanh4SW5STUdETXpUakhxenlCZmJkOFpyNjF0MGNnNk12SEc2NTg3Um9EcFBxWUFVeS1iRUZ1WUlWYkdyeUpRdGZjUjBoZFUwMDA4MTFnNmRTMnEzU2dmak1USjdDelB5czR6VkJocmkxLXBkNDRZ0gGaAUFVX3lxTE1zdlJWQW8zejNrZnJEaF96Q3FTNWpYQm1nVGhxbDVIb095dGhzOU9HaWNqeEI3SzhYaW1zVG5Va0R4RXdqWk5LcGh1eWxlZDd2ZFg5VDRrc04wZW9VeUtUNWVtN0s0Y0o1dVJ3emZrbmRITEZVcmlsMFV2YmRVZzB5Vi1YQm56dHcwaUlCMnMwS2F2cE4tRDhEQ1E?oc=5",
+          "source": "The Center Square",
+          "published": "2026-12-15T14:00:00Z",
           "summary": ""
         },
         {
-          "title": "Ireland's AI Economy: How Artificial Intelligence Is Creati",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdTFYUWwxaFgzN3Q1RWVmdTZ5NEF1YnlGUlhPbTVzVTNnWGxjaTFGRHpkcmtJM29rb05DVHhHek5sUjRfWkJoV09XXzdUd0lfeFZlVHh1ZEpibDhXMDFHajFOVnBGdFA1V1JmUjJQZG4yMlRZU0hTb2pTYkFsVllkeWo3ZG5MS3JMQUtZeW5iVWx4aEM2eUgxWEtrSHpTZEx5SklHM1BwUXJuaHJUbXNFS1pyS1NHVWtuOVI3MXpzOHk5aTdnMXBWVUh1WHk0LVU0NE9CRUduaWw?oc=5",
-          "source": "Business News This Week",
-          "published": "2026-12-14T08:59:41Z",
+          "title": "Ingram Micro Expands Partnership with Google Cloud to Accelerate AI Adoption Globally",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObDdfN1ZpVXpOSXlsWHJVMDF1R2NTNzl5enNCck9IODNFR01TQW4tNFo2RUU5Q0dCYU9RWHNkSGVEWGdqSzFLbXAtaURtU2tnS3RZbTlMdmhFaTV2cjRvMHppMnUxakM4RnhMT1pUdl8wRzNiWkQ3ZnY5Z0hyRjVWM0F0YndULW9rNWgyVS0zbWtsb3Vlb1psTmh1U1VzQ3ZpX3B6THFzYXpCLVR3dm9NbGlsdXRMZWo2YjI0Rm9BUHI5T0VYMDJRS1lpcno4anlvMExibDNJUXQ3UQ?oc=5",
+          "source": "Business Wire",
+          "published": "2026-12-15T14:00:00Z",
           "summary": ""
         },
         {
-          "title": "[Editorial] South Korea’s SMEs Lag in AI Adoption, Risking a Wider Productivity Gap",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB4QVNHMXhVTGxkUTJJcXdhNGpTM2FOWmU3QXhQZ2g2SHE3dkFWcEh3dmpUblFmZC1JUEp2eVB4TnFjbkpSMlFiUV9CeGs5bUVUMllVeVBzMms?oc=5",
-          "source": "파이낸셜뉴스",
-          "published": "2026-12-13T10:19:22Z",
+          "title": "CSRA veterans share how AI is helping power small businesses",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYjY3Mng0SEdrbkxZN3RtWmRzeVNOVTdhTnNwRjY4ZDZhbDVnSE9UVHZHUFAzejJqd2YtcDdMeFE4LWp6cHFYT3dSTFR4djFmaWpIR214TkswT0ZhUHY4SDBiZk5HUHhyeGxrRUdDNW1RRTNUMDVJNXc0QUJzYV9NbVdqdGs2MmxWWkwxZzV6VGI3UdIBpgFBVV95cUxOOExoZUxidEZJY1YxQm5wakdkNjFlOWFRMFBWMFV0MkZZUGhkbkZMLTZhZktsZVdKcEYxRzFDN1ZfTmtpejhJc2dBdGVORW04eS1GWDVaSm5PcnBnTW95aFBBOWppbmw1M3dLdVV6OV82RENiNUhKSHR4QlZEN1prWTlhQ2c3UEw2VDhEQzVicDQ0Vjd0TkxOa2NBRTFKaWk2YXlYbGJn?oc=5",
+          "source": "WRDW",
+          "published": "2026-12-15T13:38:00Z",
           "summary": ""
         },
         {
-          "title": "Small teams, big impact: How SMBs can master AI in 2027",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUnJSUldzdEpsLVRieXJqVVBLMllXbDdpaHVWSXNPVVdvWUpnRmdocjRWMHA5TGlseVVRYkZLSjF6QXBHTHRRQ3JfcVVTb2FPR3pwREZmNS1TZlRhdHZSU2FwVmNqM0EzT1dhTmYzd3JfdVk5cURBejZ6c21raGpaMXNRbzBfZUdLMkdaRFdJd2Fxa2twRkN1WWF3Tkh5V0VMN0FzWA?oc=5",
-          "source": "SmartCompany",
-          "published": "2026-12-14T04:55:25Z",
+          "title": "Emergent launches AI video & social tools for SMEs",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdUtzSXZtTkZqTGIwUllIdUR5STdIbVpMVUhvR3hrRHVvZzZlU1BoZFlfd19KTUg2Z0Z3TmVEb3hLRUNRVS1QY0s2dFMyY3BlcWR3ZE5WMWVseDctTjcycVJvQ2hKSjZ4b3NmMXRSc3ZBWG91bUM1SWFQcHIweGd4ZDN5akp0emk5Z2JzTV9IdWZBMUl3S1J1WmNmU1Y0WHVoeFczOEZtTTl6NUsyb0xKX1ZWRQ?oc=5",
+          "source": "IT Brief UK",
+          "published": "2026-12-15T12:47:56Z",
           "summary": ""
         }
       ]
@@ -164,6 +164,27 @@
       "more_url": "https://news.google.com/search?q=%22small%20law%20firm%22%20OR%20%22solo%20practitioner%22%20when%3A7d",
       "items": [
         {
+          "title": "Boutique Law Firm Puts Up To $155K In Bonuses On The Board",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQVpfYWJqaldyZlljeE4tUDNFcU9aNU9vUDRfbjhnLVZRclc4X1QwR0s1WjN6bUx3TXZYNS1oTnFHcEpEd0ZPTW1iSFB1UGxDWXg2U3h5bWxZWlh0a3dybTZwOFlJeklTQ1NUTlF1R2RaUXNkUUhWNW9SYUFYTUJsQi16LXdWNW5FVVkwT0tXZHdVcW9N?oc=5",
+          "source": "Above the Law",
+          "published": "2026-12-15T18:43:00Z",
+          "summary": ""
+        },
+        {
+          "title": "Boutique law firm merges into Meyer Unkovic & Scott, adding 10 lawyers",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWmxHcW9CRGo4YTlvaktJS1FwX2d6SzVxTjJXOXNUdV90WTJfUy05SUJ3alhwOVJic0Fva2FJLUR6LVpOY0lkVDk1dzRjR29SQnZRVVVwWWpOeVBteENjcHRFRlFISDdnNDJMcTFYV0U3QnVGWUFYdHdlN1UwMlY0c2VlMnV0SGZOUmw0U2FHdmRuZkQtSC02dGNHa3ZBclFWU3RQR0VnU0M1MWZsZ20tb3NUX2lpb1A4V3IyZ0o5VkEwNG1RVGfSAdoBQVVfeXFMTnVfNzBIZWpNNUR1QXJPQXZkMlVXTVl1OTg4Sm8zRVJfTDFvQ0sxY3Ywek03TS1RTTBEZjFna05pQnRQeVdvS3J6TG52RFJvdFFlMURSUFhJTldidE40R1plai1HcTJ3SW55ZWROOEJRdkI1c3FXeGdPd1BCMm9CS1JlSkg1UFlLQmk2UUl0LW5DZnZ5eXlaVmRjWlJGbXNpQjFWOVh6dWMtd2stMWRIajlHZnFDQ1ctN0NOLXlTOWxVYmVlTUJwcndHbHJHRzdkeW9iR0hhYjJVdHc?oc=5",
+          "source": "WPXI",
+          "published": "2026-12-15T18:33:02Z",
+          "summary": ""
+        },
+        {
+          "title": "Signed, Then Silence: 3 Ways to Close Your Client Activation Gap in 2027",
+          "url": "https://www.attorneyatwork.com/3-ways-to-close-the-law-firm-client-activation-gap/",
+          "source": "attorneyatwork.com",
+          "published": "2026-12-15T09:35:00Z",
+          "summary": "Clients won't know what you're working on unless you tell them. In addition to sharing what you've accomplished, says Dave Slovin, explain how that work helps move their matter forward. The post Signed, Then Silence: 3 Ways to Close Your…"
+        },
+        {
           "title": "Why Solo and Small Firm Lawyers Should Run More of Their Practice From One AI Tool",
           "url": "https://www.attorneyatwork.com/general-ai-tools-for-lawyers-the-hub-of-your-law-practice/",
           "source": "attorneyatwork.com",
@@ -171,10 +192,10 @@
           "summary": "Ernie Svenson says general AI tools can be the hub of a solo or small firm law practice. Pick one tool you’ll rely on for general, all-purpose work and connect it to the other software apps you use. The post Why Solo and Small Firm Lawyers…"
         },
         {
-          "title": "Boutique law firm merges into Meyer Unkovic & Scott, adding 10 lawyers - Pittsburgh Business Times",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOckEyS1R5TEt5WDgxZWN1dV9kblo5R3hpWkpEcnVHX3FZSjdHRGZ4SGIzcHBwZjFienVTb1loeUMtb0ZpSkltSXB2RUM0cmpHa3Nnand1cU53ZE5jdmtvNTlUTGZOYWtTX3V4WTRFZFE4MTY5VVkxMktrQzExbi12VTNhaHh6WGVtUDNEU2lxaEVVOWJxOFE?oc=5",
-          "source": "The Business Journals",
-          "published": "2026-12-14T11:00:00Z",
+          "title": "Minnesota Law Employment Data Shows Salary Growth",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNLUdfTzJJckNHblc0RDRILWV3SkJicWQ2S1BPcGszRF9vTVhBMFZaSGN3STdJSjBOQjQ3dm1OOVBGbXZiRDlHd0tPa1NhcWRPdTFRdU10MFJ1VTdpallZNHVwOWlzRHJpQ1IzRGpaLW4wZ1dxT2xVNnpMR2EycWRONEVmZXBJaVFR?oc=5",
+          "source": "JDJournal.com",
+          "published": "2026-12-15T03:30:00Z",
           "summary": ""
         },
         {
@@ -185,10 +206,10 @@
           "summary": ""
         },
         {
-          "title": "Md. Law Firms Combining Into 34-Atty Biz, Employment Firm",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUDBjQnZSRm51bk9lOGN2dnV0ci1jLXdfbmhhNUpMbzdxVTlia09keURtaHQzT1ZLX0FjNnhheDJvRU5oSkJKMHM3NWRVTHQwMVpja0NSRmRkZ0Z3V00xTHVyR0VxaEYwOHItYXlVWW1vWU82RWNPNW45LWFtZ3VPMEdqaC1LMkllWDZCSFBUeDl6SXdxYWNjRnI4SdIBXkFVX3lxTE4wQXVJUnBrLUFFSVdwQzZPb2Yyajd5dmlHa1RJR0xKSHZOYm1veW5fb3I3dl9yemFkWk50cHN4TXhkMFFmZjVRcjJSU1R2ZTVWbmFyTno3a0JwRzNIS0E?oc=5",
-          "source": "Law360",
-          "published": "2026-12-14T21:55:22Z",
+          "title": "Forged signature, fake invoices, and a law firm stuck with the bill",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYTJkUWc5YWkyLUUxNTk5YUZac2UtN0pxYkp3cWlSQk0wdm5aVlEzUDNPdTBEMW40UWMzMEJEOFVvNlY5NGRLdUdXd2NTT2RMMUNFaDY4eU0xbTRmN3R5YWlwTjBSTl9JY3NVWnJ4ZUNwZzBqb2ZGU3BLc1pZODNlUGN2VjNrNGZIQWRReXp2eFdmdy1pVnY1NHREdFVMSi1CenRjbnJMVUpuSGZYTlJIaUhOdkUzbVBWdFhFTVR0Z2ZnSUFzNEFhZmhNZjl1VGYzWUVB?oc=5",
+          "source": "Insurance Business",
+          "published": "2026-12-15T18:23:23Z",
           "summary": ""
         },
         {
@@ -199,10 +220,10 @@
           "summary": "Get to the Point encourages you to exercise your vocabulary muscle. The goal is to effectively communicate, not just show off your command of language. The post Stop Showing Off Your Highfalutin Vocabulary appeared first on Articles, Tips…"
         },
         {
-          "title": "Emergency Practice Owner Dr. Katie Larson Receives AAEP’s Solo Practitioner Award",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeEhsUGdCTG5uZk5WZjFFV29hQXBhcW1kZnJNSjhXWTFvc0pRLXRaVENrUTAxeUUyLVpiTXQ4OHlfQ2hlMExDX0VwQkdnVmdvVGcxQ0NqV25tQ2J6aWtsRGJGUWt5aFUwZzByR241b1JZR2h4Nm10ZWRiandSSkFxQWxLNk5VNWV5cmxCalI2Q256TnZlUk5wM2xoMUEwbFdwWHU2elBqdk52NDZacXc?oc=5",
-          "source": "The Horse – Your Guide to Equine Health Care",
-          "published": "2026-12-11T12:57:29Z",
+          "title": "Fayetteville attorney seeks injunction to stop attorney suspensions",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVlE3VkctcjFFbHJ0RlFYcjRVQUNjdkNiM0syUElkTjRXSTd3QUJsTmRDZGxETlJxdGlPdzJGZTlvXzMwN0RFYzFPZml0Z0paYW9rblhrTjBLemc0LVlTY2xXd3RRLXE2Y3Jnb2JTdkQxaThJZmQzUkNpZUhoSmxZZks1VWdOMWlRald4ZTd4V1VQRWNZc3VkdWlXWQ?oc=5",
+          "source": "The Arkansas Democrat-Gazette",
+          "published": "2026-12-14T22:11:00Z",
           "summary": ""
         },
         {
@@ -210,27 +231,6 @@
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSkJ0TEZDX1lBRHhpRDE3TVEweE1CYUw1alVCMGNOcDRDM2d2ajR4OFdmZWdZdzJ0Q1M5cFozbElKT2tQdFA5SjJjSzlNR09rNE4tQ2I2eHNZTDNBc0V4bUl6TWlSLU9TcTBDMEtVX2VyeWo4NDQzU1ZGWHBxMFVQUlJn?oc=5",
           "source": "Minnesota Lawyer",
           "published": "2026-12-14T15:28:06Z",
-          "summary": ""
-        },
-        {
-          "title": "The In-House View: 750 Law Dep’t Leaders Talk Billing, Tech, And Insourcing",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVUpXRWdLS0FadXdvRzhBZmNjVUxneElUUm55WnR6VUhWWG1UbVRTXzlOdmlIalZJcnN0U3FXX0diNWlWaHRSc1hLSzkwclRqQ0hmcUdBdkljTlZvQlBYSjZLS01YWlY2b0ZYaEdLU09Hdi1UeUR3Z1hPZ1ZHZXhRbWZjSXZsRVQwS1dJWUtzQk0yc01jSS05RUhiTmNUaG5GZVIyN3NtUQ?oc=5",
-          "source": "Above the Law",
-          "published": "2026-12-11T17:02:00Z",
-          "summary": ""
-        },
-        {
-          "title": "The Making and Unmaking of Marc Dreier: A Story of Ambition, Deception, and Greed",
-          "url": "https://legalbroadcastingcompany.com/the-making-and-unmaking-of-marc-dreier-a-story-of-ambition-deception-and-greed/",
-          "source": "legalbroadcastingcompany.com",
-          "published": "2026-12-11T17:00:00Z",
-          "summary": "Former federal prosecutor Jonathan R. Streeter recounts the investigation and prosecution of Marc Dreier, revealing how a prominent Manhattan litigator orchestrated a $700 million Ponzi scheme. The post The Making and Unmaking of Marc…"
-        },
-        {
-          "title": "Website features law firms for sale",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYmw3cm9kMThmNXJFNGhZQjM5YlB5cW1ya29iQ1UtR1NFNUJTR041V0FiUGhILUxmNG8yR1RTM1VJX0F0YTBTb05tdUtLaFluYlpuOU9RX0NBcmFteFdMdTlZQ2l6cU12ZHp1eVJrN1J6UUNtRU96eFFuZXpiUzY1bjVkUQ?oc=5",
-          "source": "The Indiana Lawyer",
-          "published": "2026-12-11T19:00:40Z",
           "summary": ""
         }
       ]
@@ -241,6 +241,55 @@
       "tagline": "Legal AI tools, adoption, and ethics through a small-firm lens.",
       "more_url": "https://news.google.com/search?q=AI%20%22small%20law%20firm%22%20OR%20%22legal%20AI%22%20when%3A7d",
       "items": [
+        {
+          "title": "OpenAI Launches Astra for Law to Support Legal Research and Drafting",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE13RWxJb0V6ZTYxQ25xeTJ6ekV4RktVLVVqWWtmYWgxZEo5WDRQMjlJckplRDhqeTE5dGlsLTJpald1aDJlRWhCNHhIUUhVSzhNOG53Ml9ZdGJ3akV6TExrTnpqUzhIVEtpZ3RJcXRkS0Y?oc=5",
+          "source": "LiveChennai",
+          "published": "2026-12-15T20:32:01Z",
+          "summary": ""
+        },
+        {
+          "title": "The Gardening Problem: Your Tech Estate Is Overwhelming You",
+          "url": "https://www.artificiallawyer.com/2026/12/15/the-gardening-problem-your-tech-estate-is-overwhelming-you/",
+          "source": "artificiallawyer.com",
+          "published": "2026-12-15T10:57:13Z",
+          "summary": "By Jennie Strickland, Clio. Technology is like gardening. Every solution you buy is a plant. You put it in the ground, and for as long ..."
+        },
+        {
+          "title": "IP Solutions Company Questel Unveils MCP Servers for Its Orbit and Equinox Corporate Platforms",
+          "url": "https://www.lawnext.com/2026/12/ip-solutions-company-questel-unveils-mcp-servers-for-its-orbit-and-equinox-corporate-platforms.html",
+          "source": "lawnext.com",
+          "published": "2026-12-15T12:55:36Z",
+          "summary": "Questel, an intellectual property software and services company, today launched Model Context Protocol (MCP) servers that connect AI assistants such as Claude and ChatGPT to its two core platforms, enabling users to search patent data and…"
+        },
+        {
+          "title": "Artificial Lawyer Predictions 2027 – Part One",
+          "url": "https://www.artificiallawyer.com/2026/12/15/artificial-lawyer-predictions-2027-part-one/",
+          "source": "artificiallawyer.com",
+          "published": "2026-12-15T07:47:20Z",
+          "summary": "Welcome to Artificial Lawyer’s now famous annual predictions, featuring a range of invite-only views from experts across the sector. There are two questions: what will ..."
+        },
+        {
+          "title": "“There is a perception that solicitors must always be reachable”: managing wellbeing in a small or medium law firm",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbFhwcnBRWVlDOVZjcVZoYVpIemVrWWZsSmsyY3lVQTNIYUo3bFliYy1DVXVJSGJabFNNaWdiVkI1WmN1VDlnREUtbFRSQzhrdHdSMWo3RG5kTXZPaTlXd1ViNWFYVlBYYndna3dYanNyaE5lWmMzSHNBSDNkd016MHN0d3l0NnB2ZkhRY2FYMF84ZjM5YXhER3hGc0FvUQ?oc=5",
+          "source": "The Law Society",
+          "published": "2026-12-15T12:01:08Z",
+          "summary": ""
+        },
+        {
+          "title": "Lawyer impacted by Arkansas bar exam scandal asks state supreme court to nix plan to suspend licenses",
+          "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNR1NadVloVUdnYkRlejZuS2I5MHBWM0h3Z0JFMzQwWHJMLWx5ZU9wR3Y4dFBGWk5aQ0p4S25QblUxZzRsVDA3NTc0cUZFb2lOeFJfQnhZM2puT0h6V1U2UlBLTVNCTjJFTmU5ZDhTUEVleWt0bC03WnN4NFhoY25JczJRMjd5dHhZYUxYeFlkaWNlMHNBSGh0cnZCdXIyUUN4b01jTmxxZF8yandZU0k2ZmpHZm40Q0pKRkIwbU1WRWRWY3k0NjVtSjFyZEJ1ZU94UVBfbGZpaGtIZGE3OVIzYjVQc3l6TXR6VlJQVWdvdGs5NTZaaVpsZGw5MGhSMjEySllVTnl4Z3JaU1lhWFVIRkJuY2VReTZWbXlMNHpBemxhcEJYNTNnWUZTcw?oc=5",
+          "source": "ABA Journal",
+          "published": "2026-12-15T18:23:00Z",
+          "summary": ""
+        },
+        {
+          "title": "Md. Law Firms Combining Into 34-Atty Biz, Employment Firm",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbVMyT2FEd1JwV2RRc1hzS1hubFRWX0NDTUZScDZxMktZdlFxMjRzQV90dUZDUHpxeVp3OHdkejBZS1k1ZUQtT1NwNjFwWU53UDRWcEx5TFJvZExkWVpaaEdSNE16eWhxd09RUWVWNkt6cEk5MGFjdjFydzQ3bXlsNl8yYVJQTVFMbTdPM08tTzBwZFZROTlWbVJ0UVhsOHAtbzFR0gFeQVVfeXFMTjBBdUlScGstQUVJV3BDNk9vZjJqN3l2aUdrVElHTEpIdk5ibW95bl9vcjd2X3J6YWRaTnRwc3hNeGQwUWZmNVFyMlJTVHZlNVZuYXJOejdrQnBHM0hLQQ?oc=5",
+          "source": "Law360",
+          "published": "2026-12-14T21:55:22Z",
+          "summary": ""
+        },
         {
           "title": "Absorb the Knowledge! – The Borg Understand Legal AI",
           "url": "https://www.artificiallawyer.com/2026/12/14/absorb-the-knowledge-the-borg-understand-legal-ai/",
@@ -261,55 +310,6 @@
           "source": "artificiallawyer.com",
           "published": "2026-12-14T07:46:10Z",
           "summary": "By Simon Black. The legal profession needs less AI hype and more tangible benefits for clients. The real opportunity is not simply to make ..."
-        },
-        {
-          "title": "NetDocuments conference highlights legal context tools for AI-powered workflows",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVVdLNEU5MjFXSkNUb3FtT3VHaGN0Z1pDdm1tWGJYUk9jVHBsaVA2UWVMUzUtU1NOWkt4a3drWXFZNU1Td2RSbGktN1ZKM3Z4LXBxWHNNeHNyY1BNODEzdEpuWXlGc2N1T2RUZUl6TE9iQ2pWN3g3ZUNLbkxSanNOSXB1WWwyTUdQdm50eUpMUDJCSnpEUUZDM1dnbExlaWk2LVhoRGFoME5LZm44MmtlaGk2dEgwS05JOWVJZlRR?oc=5",
-          "source": "Massachusetts Lawyers Weekly",
-          "published": "2026-12-14T13:18:45Z",
-          "summary": ""
-        },
-        {
-          "title": "Legal Tech Talks: Courtroom CEO On AI Beyond Efficiency",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVFoyN2RBU29kX3pnM1dYRDFGVTVLWXNhY1BQMGdnM0g3TllsUzBwcHk5ODJ0UXlMeW11dE1UcUZZa2pmM2RwWE9TekRPM3RmS25RLThyWC15SmlZTWdZeTV0cHJiaTN6ZVBBMDNrdU5Qa1VBMFZxazRhdUtQZWJjbUlSVG9IYkFOUE1fR1J1UWZJLXNYdUhubDNtVdIBXkFVX3lxTFBGZUNzeVAzcnlnakx0Z2pfc2JIdEQtQS1lMW9CMzNOQXVrYzdjZlhQSXFJMmg1TlBXUTV0MGx6T2ctWHNJbFJVWk1xV0pYODQ2SjVpamJ3ajg5cXdzRnc?oc=5",
-          "source": "Law360",
-          "published": "2026-12-14T21:35:34Z",
-          "summary": ""
-        },
-        {
-          "title": "FIFA Beats Antitrust Case After Attys Fail To Pay AI Sanction",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTlB4QXpzNWtnTXk3OFpYOW1GZTFHRmZ1Q3RVUlJNeWlaTDF3ZDNvVkxUVV9oN3gyNXZ0ZUhlWDlPdU51ejNjclV4TGQyU2RuRkp0NnA0T0c2Vlp5dFZncjloR2FfSVA4OEFraVhHdzdGbGk3ZVBvMVhxOFJ2d2RzcEZfN0tQS2NXbGk5N2laNmt5MGFvWEJJaXhHYzhXdGJEMzFDY0Jfay1ncDhNa09naU5yck1PdDI3NWhrdkNIMXRUQdIBXkFVX3lxTE5lT2NBYXdGNzlBcTdHblJxaC1rRTFmdUtweFI4SzJ6N1ZadFcxQ3A3MFctYjhqbGhGX0RlYndEY0RvQnhUN0ktejIzaGpiVFJ3T21fYkUzdjZ1RDVTcXc?oc=5",
-          "source": "Law360",
-          "published": "2026-12-14T21:32:55Z",
-          "summary": ""
-        },
-        {
-          "title": "AI Answering Services for Law Firms: Costs, Benefits and Risks",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBDSFoxTEl0Y2poNDFYTWY4NFpuZ2VuNmRpSXRERExIeWRfNFVoUHNBZ1gxTDRHT1JKM204bkJHMVItUWZmRGptLTZTNThBQ3RicTFlNm43V3hYa2I0V0xkbVE0c3FPejYwOGQ4LW96RnZleUFRcVVmUWF3QQ?oc=5",
-          "source": "Lawyer Monthly",
-          "published": "2026-12-14T21:16:04Z",
-          "summary": ""
-        },
-        {
-          "title": "AI Legal Assistants: Companies and Technology in 2027",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBzMlByNlRGXy1XT25MV2FmWURhYk0tR0R6M1hFWWZqT28wdlBlcXNTcUp3cGJ1aGdZYlJGRGgxbmszek1YaVM2SDhlWGp0bFZpdzVNWjRZQmF2S1U2TGI2R2dBUHVKU1IxM1BaS1NfUkV4YUphNWVGRVZYQzQ?oc=5",
-          "source": "Lawyer Monthly",
-          "published": "2026-12-14T20:53:06Z",
-          "summary": ""
-        },
-        {
-          "title": "Legal Tech Providers Embrace Integrations in the Agentic AI Era",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdWFmcGd2bmtDdU9feFk1MXNNVjFiSHNwMEpMZ0tBLXdObGhuTm1zZmowbi11UUNNNXBYemdnU0FITngxY2V1bVdCQUhybVNKak8zY3ItUHBOMFowVlVZTC1QNXRyTG9BeFJjOTBBaXhrMkdkMVJsX2RzclhCUmxCWHZ1ZWtxVHl2YTF4NVdJQjlLSnYxa0hBWGdTSQ?oc=5",
-          "source": "Law.com",
-          "published": "2026-12-14T20:41:20Z",
-          "summary": ""
-        },
-        {
-          "title": "Cozen O'Connor Appoints Al Hounsell As First Chief AI Officer To Expand Legal Technology Strategy",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPelpaVHVkSDVjQkhoS3FiRVFCc1doQmhXM2pTR0kzbS1JLVJVc04yZXFBUEV2MG9PQU5YWHAydHlqdE15bEZJV0ZCRTc2VzgtUzRteWFpT01QRmNXTlp2NWRqOGxTS0Y3QnBEdkdZeUFULXhKLXFGaWhJZnRaM19PemhTSkR3R3JIbmdCTXVxNm9qdl9RMU1tSXpNWFdPTEVyMVI3akk5bWdaTVZ6TTNPeWtIS2N3ejA?oc=5",
-          "source": "Pulse 2.0",
-          "published": "2026-12-14T19:31:52Z",
-          "summary": ""
         }
       ]
     },
@@ -323,7 +323,7 @@
           "title": "Legal Tech - 2026 Market & Investments Trends",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeHBjemcySkxEV2VYNVdaVzJ6ZS1GUk96RC1rY1d0T0c1UUlfOFUybWxkc2ZFM0FfTGRBcGhOZ0ExWW1FX2syeTJhMEFiS3BDWGx2OXYtRU1hd1dxdG5DLXNEYVh5MEJBZkNVRDIzRDVrZF85bjMzODJua0Rickc3YjY3eE5NVHlDcVFLaGRB?oc=5",
           "source": "Tracxn",
-          "published": "2026-12-02T01:00:17Z",
+          "published": "2026-12-08T11:56:48Z",
           "summary": ""
         },
         {
